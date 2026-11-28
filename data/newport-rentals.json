@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-11-28T17:34:13+00:00",
+  "updated_at": "2026-11-28T23:41:48+00:00",
   "units": {
     "Aquablu|523": {
       "building": "Aquablu",
@@ -3196,25 +3196,6 @@
         {
           "date": "2026-11-28",
           "price": 4440
-        }
-      ]
-    },
-    "Beach|1628": {
-      "building": "Beach",
-      "unit": "1628",
-      "beds": "1 Bedroom",
-      "rent": 4040,
-      "base_rent": 3982,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 800,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-11-28",
-      "price_history": [
-        {
-          "date": "2026-11-28",
-          "price": 4040
         }
       ]
     },
@@ -7994,57 +7975,6 @@
         {
           "date": "2026-11-28",
           "price": 4035
-        }
-      ]
-    },
-    "Ellipse|3203": {
-      "building": "Ellipse",
-      "unit": "3203",
-      "beds": "1 Bedroom",
-      "rent": 4490,
-      "base_rent": 4432,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 813,
-      "special": "1 Month Free",
-      "floor_plan": null,
-      "first_seen": "2026-11-19",
-      "price_history": [
-        {
-          "date": "2026-11-19",
-          "price": 4526
-        },
-        {
-          "date": "2026-11-20",
-          "price": 4524
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4517
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4507
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4494
-        },
-        {
-          "date": "2026-11-25",
-          "price": 4499
-        },
-        {
-          "date": "2026-11-26",
-          "price": 4490
-        },
-        {
-          "date": "2026-11-27",
-          "price": 4496
-        },
-        {
-          "date": "2026-11-28",
-          "price": 4490
         }
       ]
     },
