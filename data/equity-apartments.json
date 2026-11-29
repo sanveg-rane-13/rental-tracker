@@ -1,6 +1,6 @@
 {
   "property": "Equity Apartments",
-  "updated_at": "2026-11-29T07:30:01+00:00",
+  "updated_at": "2026-11-29T17:53:21+00:00",
   "units": {
     "Hudson Point|415": {
       "building": "Hudson Point",
@@ -233,7 +233,7 @@
       "rent": null,
       "base_rent": 3819,
       "base_rent_max": null,
-      "available": "12/3/2026",
+      "available": "12/4/2026",
       "sqft": 913,
       "special": null,
       "floor_plan": "E1 & J1",
