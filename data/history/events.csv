@@ -11060,3 +11060,13 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-11-28T23:41,2026-11-28 18:41,VYV,,N-2110,1 Bedroom,listed,3863,,3863,,,12/28/2026,,739,A13,,2026-11-28,
 2026-11-28T23:41,2026-11-28 18:41,Lenox,,,,site_failed,,,,,,,,,,,,no units parsed
 2026-11-28T23:41,2026-11-28 18:41,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,no units parsed
+2026-11-29T07:29,2026-11-29 02:29,Avalon Cove,Avalon Cove,3143,1 Bedroom,available_change,3535,,3535,,,11/30/2026,11/29/2026,778,A18,22-month lease,2026-09-24,
+2026-11-29T07:29,2026-11-29 02:29,Avalon Cove,Avalon Cove,4117,1 Bedroom,available_change,3585,,3585,,,11/30/2026,11/29/2026,778,A18,22-month lease,2026-09-24,
+2026-11-29T07:29,2026-11-29 02:29,Avalon Cove,Avalon Cove,3138,1 Bedroom,available_change,3785,,3785,,,11/30/2026,11/29/2026,778,A5,22-month lease,2026-09-24,
+2026-11-29T07:29,2026-11-29 02:29,Avalon Cove,Avalon Cove,2128,1 Bedroom,available_change,3745,,3745,,,11/30/2026,11/29/2026,817,A8,22-month lease,2026-11-18,
+2026-11-29T07:29,2026-11-29 02:29,Avalon Cove,Avalon Cove,4403,1 Bedroom,available_change,4105,,4105,,,11/30/2026,11/29/2026,1039,A12,22-month lease,2026-10-17,
+2026-11-29T07:29,2026-11-29 02:29,Equity Apartments,Portside Towers,406,1 Bedroom,available_change,3819,,3819,,,12/3/2026,12/4/2026,913,E1 & J1,,2026-11-07,
+2026-11-29T07:29,2026-11-29 02:29,Equity Apartments,The Pier,1-318,1 Bedroom,delisted,3606,,3606,,,Now,,703,A3,,2026-09-27,
+2026-11-29T07:29,2026-11-29 02:29,VYV,,N-2110,1 Bedroom,delisted,3863,,3863,,,12/28/2026,,739,A13,,2026-11-28,
+2026-11-29T07:29,2026-11-29 02:29,Lenox,,,,site_failed,,,,,,,,,,,,no units parsed
+2026-11-29T07:29,2026-11-29 02:29,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,no units parsed

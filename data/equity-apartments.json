@@ -1,6 +1,6 @@
 {
   "property": "Equity Apartments",
-  "updated_at": "2026-11-28T23:41:48+00:00",
+  "updated_at": "2026-11-29T07:30:01+00:00",
   "units": {
     "Hudson Point|415": {
       "building": "Hudson Point",
@@ -233,7 +233,7 @@
       "rent": null,
       "base_rent": 3819,
       "base_rent_max": null,
-      "available": "12/4/2026",
+      "available": "12/3/2026",
       "sqft": 913,
       "special": null,
       "floor_plan": "E1 & J1",
@@ -500,45 +500,6 @@
         {
           "date": "2026-11-12",
           "price": 3607
-        }
-      ]
-    },
-    "The Pier|1-318": {
-      "building": "The Pier",
-      "unit": "1-318",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3606,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 703,
-      "special": null,
-      "floor_plan": "A3",
-      "first_seen": "2026-09-27",
-      "price_history": [
-        {
-          "date": "2026-09-27",
-          "price": 3826
-        },
-        {
-          "date": "2026-10-01",
-          "price": 3876
-        },
-        {
-          "date": "2026-10-14",
-          "price": 3801
-        },
-        {
-          "date": "2026-10-23",
-          "price": 3756
-        },
-        {
-          "date": "2026-10-28",
-          "price": 3681
-        },
-        {
-          "date": "2026-11-12",
-          "price": 3606
         }
       ]
     },
