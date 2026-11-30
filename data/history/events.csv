@@ -11180,3 +11180,14 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-11-29T17:53,2026-11-29 12:53,VYV,,N-2110,1 Bedroom,listed,3863,,3863,,,12/28/2026,,739,A13,,2026-11-29,
 2026-11-29T17:53,2026-11-29 12:53,Lenox,,,,site_failed,,,,,,,,,,,,no units parsed
 2026-11-29T17:53,2026-11-29 12:53,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,no units parsed
+2026-11-30T00:19,2026-11-29 19:19,Newport Rentals,Beach,311,1 Bedroom,delisted,4451,,4393,,4451,Now,,761,,1 Month Free,2026-09-24,
+2026-11-30T00:19,2026-11-29 19:19,BLVD Collection,BLVD 425,MS-2208S,1 Bedroom,delisted,4295,,4295,,,Now,,786,B475S A4,,2026-11-25,
+2026-11-30T00:19,2026-11-29 19:19,Avalon Cove,Avalon Cove,3143,1 Bedroom,available_change,3535,,3535,,,12/1/2026,11/30/2026,778,A18,22-month lease,2026-09-24,
+2026-11-30T00:19,2026-11-29 19:19,Avalon Cove,Avalon Cove,4117,1 Bedroom,available_change,3585,,3585,,,12/1/2026,11/30/2026,778,A18,22-month lease,2026-09-24,
+2026-11-30T00:19,2026-11-29 19:19,Avalon Cove,Avalon Cove,3138,1 Bedroom,available_change,3785,,3785,,,12/1/2026,11/30/2026,778,A5,22-month lease,2026-09-24,
+2026-11-30T00:19,2026-11-29 19:19,Avalon Cove,Avalon Cove,2128,1 Bedroom,available_change,3745,,3745,,,12/1/2026,11/30/2026,817,A8,22-month lease,2026-11-18,
+2026-11-30T00:19,2026-11-29 19:19,Avalon Cove,Avalon Cove,4403,1 Bedroom,available_change,4105,,4105,,,12/1/2026,11/30/2026,1039,A12,22-month lease,2026-10-17,
+2026-11-30T00:19,2026-11-29 19:19,VYV,,N-2110,1 Bedroom,price_change,3938,3863,3938,,,12/28/2026,,739,A13,,2026-11-29,
+2026-11-30T00:19,2026-11-29 19:19,VYV,,S-3059,1 Bedroom,delisted,3975,,3975,,,Now,,759,A15,,2026-11-20,
+2026-11-30T00:19,2026-11-29 19:19,Lenox,,,,site_failed,,,,,,,,,,,,no units parsed
+2026-11-30T00:19,2026-11-29 19:19,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,no units parsed

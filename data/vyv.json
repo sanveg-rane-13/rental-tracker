@@ -1,6 +1,6 @@
 {
   "property": "VYV",
-  "updated_at": "2026-11-29T17:53:22+00:00",
+  "updated_at": "2026-11-30T00:19:15+00:00",
   "units": {
     "|N-1008": {
       "building": "",
@@ -69,7 +69,7 @@
       "unit": "N-2110",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3863,
+      "base_rent": 3938,
       "base_rent_max": null,
       "available": "12/28/2026",
       "sqft": 739,
@@ -80,6 +80,10 @@
         {
           "date": "2026-11-29",
           "price": 3863
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3938
         }
       ]
     },
@@ -181,33 +185,6 @@
         {
           "date": "2026-11-20",
           "price": 3970
-        }
-      ]
-    },
-    "|S-3059": {
-      "building": "",
-      "unit": "S-3059",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3975,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 759,
-      "special": null,
-      "floor_plan": "A15",
-      "first_seen": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 3850
-        },
-        {
-          "date": "2026-11-20",
-          "price": 3857
-        },
-        {
-          "date": "2026-11-20",
-          "price": 3975
         }
       ]
     },

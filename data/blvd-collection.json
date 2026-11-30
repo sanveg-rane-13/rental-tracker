@@ -1,6 +1,6 @@
 {
   "property": "BLVD Collection",
-  "updated_at": "2026-11-29T17:53:21+00:00",
+  "updated_at": "2026-11-30T00:19:15+00:00",
   "units": {
     "BLVD 425|M1-1004": {
       "building": "BLVD 425",
@@ -360,25 +360,6 @@
         {
           "date": "2026-11-25",
           "price": 4225
-        }
-      ]
-    },
-    "BLVD 425|MS-2208S": {
-      "building": "BLVD 425",
-      "unit": "MS-2208S",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 4295,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 786,
-      "special": null,
-      "floor_plan": "B475S A4",
-      "first_seen": "2026-11-25",
-      "price_history": [
-        {
-          "date": "2026-11-25",
-          "price": 4295
         }
       ]
     },
