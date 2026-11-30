@@ -1,13 +1,13 @@
 {
   "property": "Avalon Cove",
-  "updated_at": "2026-11-30T00:19:15+00:00",
+  "updated_at": "2026-11-30T13:44:30+00:00",
   "units": {
     "Avalon Cove|1109": {
       "building": "Avalon Cove",
       "unit": "1109",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3795,
+      "base_rent": 3835,
       "base_rent_max": null,
       "available": "1/19/2027",
       "sqft": 778,
@@ -86,6 +86,10 @@
         {
           "date": "2026-11-28",
           "price": 3795
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3835
         }
       ]
     },
@@ -94,7 +98,7 @@
       "unit": "2121",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3760,
+      "base_rent": 3800,
       "base_rent_max": null,
       "available": "12/29/2026",
       "sqft": 818,
@@ -217,6 +221,10 @@
         {
           "date": "2026-11-28",
           "price": 3760
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3800
         }
       ]
     },
@@ -248,7 +256,7 @@
       "base_rent_max": null,
       "available": "12/2/2026",
       "sqft": 693,
-      "special": "20-month lease",
+      "special": "21-month lease",
       "floor_plan": "A2",
       "first_seen": "2026-09-24",
       "price_history": [
@@ -841,7 +849,7 @@
       "unit": "3151",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3680,
+      "base_rent": 3720,
       "base_rent_max": null,
       "available": "12/28/2026",
       "sqft": 778,
@@ -888,6 +896,10 @@
         {
           "date": "2026-11-28",
           "price": 3680
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3720
         }
       ]
     },
@@ -896,7 +908,7 @@
       "unit": "3238",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4015,
+      "base_rent": 4055,
       "base_rent_max": null,
       "available": "12/31/2026",
       "sqft": 790,
@@ -995,6 +1007,10 @@
         {
           "date": "2026-11-28",
           "price": 4015
+        },
+        {
+          "date": "2026-11-30",
+          "price": 4055
         }
       ]
     },
@@ -1317,7 +1333,7 @@
       "unit": "5123",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3830,
+      "base_rent": 3870,
       "base_rent_max": null,
       "available": "12/22/2026",
       "sqft": 818,
@@ -1476,6 +1492,10 @@
         {
           "date": "2026-11-28",
           "price": 3830
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3870
         }
       ]
     },
@@ -1484,7 +1504,7 @@
       "unit": "5235",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3880,
+      "base_rent": 3920,
       "base_rent_max": null,
       "available": "1/6/2027",
       "sqft": 818,
@@ -1615,6 +1635,10 @@
         {
           "date": "2026-11-28",
           "price": 3880
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3920
         }
       ]
     },
@@ -1623,7 +1647,7 @@
       "unit": "5239",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3945,
+      "base_rent": 3985,
       "base_rent_max": null,
       "available": "12/22/2026",
       "sqft": 832,
@@ -1790,6 +1814,10 @@
         {
           "date": "2026-11-28",
           "price": 3945
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3985
         }
       ]
     },
@@ -1802,7 +1830,7 @@
       "base_rent_max": null,
       "available": "12/2/2026",
       "sqft": 1351,
-      "special": "20-month lease",
+      "special": "21-month lease",
       "floor_plan": "A14LP",
       "first_seen": "2026-10-02",
       "price_history": [
@@ -2017,7 +2045,7 @@
       "unit": "6132",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3835,
+      "base_rent": 3875,
       "base_rent_max": null,
       "available": "12/29/2026",
       "sqft": 817,
@@ -2184,6 +2212,10 @@
         {
           "date": "2026-11-28",
           "price": 3835
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3875
         }
       ]
     }
