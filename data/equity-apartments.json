@@ -1,7 +1,26 @@
 {
   "property": "Equity Apartments",
-  "updated_at": "2026-12-01T05:48:12+00:00",
+  "updated_at": "2026-12-02T02:35:57+00:00",
   "units": {
+    "Hudson Point|402": {
+      "building": "Hudson Point",
+      "unit": "402",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3443,
+      "base_rent_max": null,
+      "available": "2/5/2027",
+      "sqft": 726,
+      "special": null,
+      "floor_plan": "Hudson (A1)",
+      "first_seen": "2026-12-02",
+      "price_history": [
+        {
+          "date": "2026-12-02",
+          "price": 3443
+        }
+      ]
+    },
     "Hudson Point|415": {
       "building": "Hudson Point",
       "unit": "415",
@@ -87,12 +106,31 @@
         }
       ]
     },
+    "Madox|419": {
+      "building": "Madox",
+      "unit": "419",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3380,
+      "base_rent_max": null,
+      "available": "2/19/2027",
+      "sqft": 709,
+      "special": null,
+      "floor_plan": "A2",
+      "first_seen": "2026-12-02",
+      "price_history": [
+        {
+          "date": "2026-12-02",
+          "price": 3380
+        }
+      ]
+    },
     "Portside Towers|1711": {
       "building": "Portside Towers",
       "unit": "1711",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3730,
+      "base_rent": 3830,
       "base_rent_max": null,
       "available": "12/25/2026",
       "sqft": 917,
@@ -103,6 +141,10 @@
         {
           "date": "2026-11-24",
           "price": 3730
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3830
         }
       ]
     },
@@ -167,7 +209,7 @@
       "rent": null,
       "base_rent": 3801,
       "base_rent_max": null,
-      "available": "12/4/2026",
+      "available": "12/5/2026",
       "sqft": 777,
       "special": null,
       "floor_plan": "C1B",
@@ -231,7 +273,7 @@
       "unit": "406",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3819,
+      "base_rent": 3919,
       "base_rent_max": null,
       "available": "12/4/2026",
       "sqft": 913,
@@ -246,6 +288,10 @@
         {
           "date": "2026-11-18",
           "price": 3819
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3919
         }
       ]
     },
@@ -256,7 +302,7 @@
       "rent": null,
       "base_rent": 3821,
       "base_rent_max": null,
-      "available": "12/4/2026",
+      "available": "12/5/2026",
       "sqft": 889,
       "special": null,
       "floor_plan": "D1 & K1",
@@ -300,7 +346,7 @@
       "unit": "411",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3741,
+      "base_rent": 3841,
       "base_rent_max": null,
       "available": "12/24/2026",
       "sqft": 917,
@@ -311,6 +357,10 @@
         {
           "date": "2026-11-24",
           "price": 3741
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3841
         }
       ]
     },
@@ -345,37 +395,14 @@
         }
       ]
     },
-    "Portside Towers|512": {
-      "building": "Portside Towers",
-      "unit": "512",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3288,
-      "base_rent_max": null,
-      "available": "1/1/2027",
-      "sqft": 763,
-      "special": null,
-      "floor_plan": "L1 & M1",
-      "first_seen": "2026-11-10",
-      "price_history": [
-        {
-          "date": "2026-11-10",
-          "price": 3363
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3288
-        }
-      ]
-    },
     "Portside Towers|606": {
       "building": "Portside Towers",
       "unit": "606",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3830,
+      "base_rent": 3930,
       "base_rent_max": null,
-      "available": "12/11/2026",
+      "available": "12/5/2026",
       "sqft": 913,
       "special": null,
       "floor_plan": "E1 & J1",
@@ -388,6 +415,10 @@
         {
           "date": "2026-11-18",
           "price": 3830
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3930
         }
       ]
     },
@@ -472,34 +503,22 @@
         }
       ]
     },
-    "The Pier|1-304": {
+    "The Pier|1-318": {
       "building": "The Pier",
-      "unit": "1-304",
+      "unit": "1-318",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3607,
+      "base_rent": 3606,
       "base_rent_max": null,
-      "available": "1/20/2027",
+      "available": "Now",
       "sqft": 703,
       "special": null,
       "floor_plan": "A3",
-      "first_seen": "2026-10-13",
+      "first_seen": "2026-12-02",
       "price_history": [
         {
-          "date": "2026-10-13",
-          "price": 3802
-        },
-        {
-          "date": "2026-10-14",
-          "price": 3727
-        },
-        {
-          "date": "2026-10-23",
-          "price": 3682
-        },
-        {
-          "date": "2026-11-12",
-          "price": 3607
+          "date": "2026-12-02",
+          "price": 3606
         }
       ]
     },
@@ -635,6 +654,25 @@
         {
           "date": "2026-11-12",
           "price": 3780
+        }
+      ]
+    },
+    "The Pier|1-605": {
+      "building": "The Pier",
+      "unit": "1-605",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 4089,
+      "base_rent_max": null,
+      "available": "1/15/2027",
+      "sqft": 984,
+      "special": null,
+      "floor_plan": "A11S",
+      "first_seen": "2026-12-02",
+      "price_history": [
+        {
+          "date": "2026-12-02",
+          "price": 4089
         }
       ]
     }

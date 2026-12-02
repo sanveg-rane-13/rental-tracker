@@ -1,6 +1,6 @@
 {
   "property": "VYV",
-  "updated_at": "2026-12-01T05:48:12+00:00",
+  "updated_at": "2026-12-02T02:35:58+00:00",
   "units": {
     "|N-1008": {
       "building": "",
@@ -72,30 +72,22 @@
         }
       ]
     },
-    "|N-2110": {
+    "|N-2712": {
       "building": "",
-      "unit": "N-2110",
+      "unit": "N-2712",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3978,
+      "base_rent": 3846,
       "base_rent_max": null,
-      "available": "12/28/2026",
-      "sqft": 739,
+      "available": "2/6/2027",
+      "sqft": 720,
       "special": null,
-      "floor_plan": "A13",
-      "first_seen": "2026-11-29",
+      "floor_plan": "A07",
+      "first_seen": "2026-12-02",
       "price_history": [
         {
-          "date": "2026-11-29",
-          "price": 3863
-        },
-        {
-          "date": "2026-11-30",
-          "price": 3938
-        },
-        {
-          "date": "2026-12-01",
-          "price": 3978
+          "date": "2026-12-02",
+          "price": 3846
         }
       ]
     },
@@ -217,7 +209,7 @@
       "unit": "S-2652",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4192,
+      "base_rent": 4193,
       "base_rent_max": null,
       "available": "2/5/2027",
       "sqft": 708,
@@ -228,6 +220,10 @@
         {
           "date": "2026-12-01",
           "price": 4192
+        },
+        {
+          "date": "2026-12-02",
+          "price": 4193
         }
       ]
     },
@@ -236,7 +232,7 @@
       "unit": "S-2961",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4010,
+      "base_rent": 4050,
       "base_rent_max": null,
       "available": "1/25/2027",
       "sqft": 734,
@@ -247,6 +243,10 @@
         {
           "date": "2026-12-01",
           "price": 4010
+        },
+        {
+          "date": "2026-12-02",
+          "price": 4050
         }
       ]
     },

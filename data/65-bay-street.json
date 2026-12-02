@@ -1,13 +1,13 @@
 {
   "property": "65 Bay Street",
-  "updated_at": "2026-12-01T05:48:12+00:00",
+  "updated_at": "2026-12-02T02:35:57+00:00",
   "units": {
     "65 Bay Street|03-06": {
       "building": "65 Bay Street",
       "unit": "03-06",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4290,
+      "base_rent": 4306,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 911,
@@ -186,6 +186,10 @@
         {
           "date": "2026-11-28",
           "price": 4290
+        },
+        {
+          "date": "2026-12-02",
+          "price": 4306
         }
       ]
     },
@@ -849,7 +853,7 @@
       "unit": "31-01",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3743,
+      "base_rent": 3762,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 685,
@@ -1064,6 +1068,10 @@
         {
           "date": "2026-11-28",
           "price": 3743
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3762
         }
       ]
     },
@@ -1155,7 +1163,7 @@
       "unit": "38-03",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4135,
+      "base_rent": 4151,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 797,
@@ -1246,6 +1254,10 @@
         {
           "date": "2026-11-28",
           "price": 4135
+        },
+        {
+          "date": "2026-12-02",
+          "price": 4151
         }
       ]
     },

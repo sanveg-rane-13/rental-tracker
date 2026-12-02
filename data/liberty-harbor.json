@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-01T05:48:11+00:00",
+  "updated_at": "2026-12-02T02:35:57+00:00",
   "units": {
     "333 Grand|1010": {
       "building": "333 Grand",
@@ -442,6 +442,25 @@
         {
           "date": "2026-11-18",
           "price": 3430
+        }
+      ]
+    },
+    "The Zenith|805": {
+      "building": "The Zenith",
+      "unit": "805",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3471,
+      "base_rent_max": null,
+      "available": "3/10/2027",
+      "sqft": 664,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-02",
+      "price_history": [
+        {
+          "date": "2026-12-02",
+          "price": 3471
         }
       ]
     },
