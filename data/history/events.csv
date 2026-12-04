@@ -11864,3 +11864,11 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-04T14:53,2026-12-04 09:53,Equity Apartments,The Pier,1-605,1 Bedroom,available_change,4089,,4089,,,12/10/2026,12/11/2026,984,A11S,,2026-12-02,
 2026-12-04T14:53,2026-12-04 09:53,Lenox,,,,site_failed,,,,,,,,,,,,no units parsed
 2026-12-04T14:53,2026-12-04 09:53,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,no units parsed
+2026-12-04T22:31,2026-12-04 17:31,Newport Rentals,Lincoln House,412,1 Bedroom,listed,3319,,3306,,3319,1/27/2027,,705,,,2026-12-04,
+2026-12-04T22:31,2026-12-04 17:31,Newport Rentals,Atlantic,111,1 Bedroom,delisted,4018,,3970,,4018,Now,,1000,,1 Month Free,2026-09-24,
+2026-12-04T22:31,2026-12-04 17:31,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-04T22:31,2026-12-04 17:31,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-04T22:31,2026-12-04 17:31,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-04T22:31,2026-12-04 17:31,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-04T22:31,2026-12-04 17:31,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-04T22:31,2026-12-04 17:31,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
