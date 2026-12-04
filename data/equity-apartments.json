@@ -1,6 +1,6 @@
 {
   "property": "Equity Apartments",
-  "updated_at": "2026-12-03T02:21:52+00:00",
+  "updated_at": "2026-12-04T04:19:43+00:00",
   "units": {
     "Hudson Point|402": {
       "building": "Hudson Point",
@@ -209,7 +209,7 @@
       "rent": null,
       "base_rent": 3801,
       "base_rent_max": null,
-      "available": "12/8/2026",
+      "available": "12/5/2026",
       "sqft": 777,
       "special": null,
       "floor_plan": "C1B",
@@ -275,7 +275,7 @@
       "rent": null,
       "base_rent": 3919,
       "base_rent_max": null,
-      "available": "12/4/2026",
+      "available": "Now",
       "sqft": 913,
       "special": null,
       "floor_plan": "E1 & J1",
@@ -329,7 +329,7 @@
       "rent": null,
       "base_rent": 3358,
       "base_rent_max": null,
-      "available": "12/24/2026",
+      "available": "12/25/2026",
       "sqft": 695,
       "special": null,
       "floor_plan": "L",
@@ -348,7 +348,7 @@
       "rent": null,
       "base_rent": 3841,
       "base_rent_max": null,
-      "available": "12/24/2026",
+      "available": "12/30/2026",
       "sqft": 917,
       "special": null,
       "floor_plan": "B1",
@@ -406,7 +406,7 @@
       "rent": null,
       "base_rent": 3930,
       "base_rent_max": null,
-      "available": "12/8/2026",
+      "available": "12/9/2026",
       "sqft": 913,
       "special": null,
       "floor_plan": "E1 & J1",
@@ -507,22 +507,22 @@
         }
       ]
     },
-    "The Pier|1-318": {
+    "The Pier|1-304": {
       "building": "The Pier",
-      "unit": "1-318",
+      "unit": "1-304",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3606,
+      "base_rent": 3607,
       "base_rent_max": null,
-      "available": "Now",
+      "available": "1/20/2027",
       "sqft": 703,
       "special": null,
       "floor_plan": "A3",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-04",
       "price_history": [
         {
-          "date": "2026-12-02",
-          "price": 3606
+          "date": "2026-12-04",
+          "price": 3607
         }
       ]
     },
@@ -668,7 +668,7 @@
       "rent": null,
       "base_rent": 4089,
       "base_rent_max": null,
-      "available": "1/14/2027",
+      "available": "12/11/2026",
       "sqft": 984,
       "special": null,
       "floor_plan": "A11S",

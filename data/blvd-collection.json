@@ -1,6 +1,6 @@
 {
   "property": "BLVD Collection",
-  "updated_at": "2026-12-03T02:21:52+00:00",
+  "updated_at": "2026-12-04T04:19:43+00:00",
   "units": {
     "BLVD 425|M1-0302": {
       "building": "BLVD 425",
@@ -9,7 +9,7 @@
       "rent": null,
       "base_rent": 4005,
       "base_rent_max": null,
-      "available": "1/29/2027",
+      "available": "2/2/2027",
       "sqft": 868,
       "special": null,
       "floor_plan": "B425 A12",
@@ -21,6 +21,25 @@
         }
       ]
     },
+    "BLVD 425|M1-0804": {
+      "building": "BLVD 425",
+      "unit": "M1-0804",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3630,
+      "base_rent_max": null,
+      "available": "2/1/2027",
+      "sqft": 709,
+      "special": null,
+      "floor_plan": "B425 A2",
+      "first_seen": "2026-12-04",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price": 3630
+        }
+      ]
+    },
     "BLVD 425|M1-0813": {
       "building": "BLVD 425",
       "unit": "M1-0813",
@@ -28,7 +47,7 @@
       "rent": null,
       "base_rent": 3705,
       "base_rent_max": null,
-      "available": "12/19/2026",
+      "available": "12/22/2026",
       "sqft": 830,
       "special": null,
       "floor_plan": "B425 A10A",
@@ -56,6 +75,25 @@
         {
           "date": "2026-11-25",
           "price": 3840
+        }
+      ]
+    },
+    "BLVD 425|M1-1010": {
+      "building": "BLVD 425",
+      "unit": "M1-1010",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3790,
+      "base_rent_max": null,
+      "available": "12/15/2026",
+      "sqft": 689,
+      "special": null,
+      "floor_plan": "B425 A1",
+      "first_seen": "2026-12-04",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price": 3790
         }
       ]
     },
@@ -132,6 +170,25 @@
         {
           "date": "2026-11-25",
           "price": 3950
+        }
+      ]
+    },
+    "BLVD 425|M2-1604": {
+      "building": "BLVD 425",
+      "unit": "M2-1604",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3555,
+      "base_rent_max": null,
+      "available": "2/4/2027",
+      "sqft": 714,
+      "special": null,
+      "floor_plan": "B401 A1",
+      "first_seen": "2026-12-04",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price": 3555
         }
       ]
     },
@@ -322,6 +379,25 @@
         {
           "date": "2026-11-25",
           "price": 3755
+        }
+      ]
+    },
+    "BLVD 425|MN-3308N": {
+      "building": "BLVD 425",
+      "unit": "MN-3308N",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 4130,
+      "base_rent_max": null,
+      "available": "1/31/2027",
+      "sqft": 819,
+      "special": null,
+      "floor_plan": "B475N A3",
+      "first_seen": "2026-12-04",
+      "price_history": [
+        {
+          "date": "2026-12-04",
+          "price": 4130
         }
       ]
     },
