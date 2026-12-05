@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-05T07:49:26+00:00",
+  "updated_at": "2026-12-05T18:01:24+00:00",
   "units": {
     "333 Grand|1010": {
       "building": "333 Grand",
@@ -265,37 +265,6 @@
         }
       ]
     },
-    "88 Regent|1905": {
-      "building": "88 Regent",
-      "unit": "1905",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3795,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 636,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-09-24",
-      "price_history": [
-        {
-          "date": "2026-09-24",
-          "price": 3911
-        },
-        {
-          "date": "2026-10-02",
-          "price": 3585
-        },
-        {
-          "date": "2026-11-10",
-          "price": 3479
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3795
-        }
-      ]
-    },
     "88 Regent|2705": {
       "building": "88 Regent",
       "unit": "2705",
@@ -458,6 +427,25 @@
         {
           "date": "2026-11-18",
           "price": 3430
+        }
+      ]
+    },
+    "The Zenith|512": {
+      "building": "The Zenith",
+      "unit": "512",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3295,
+      "base_rent_max": null,
+      "available": "Now",
+      "sqft": 731,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-05",
+      "price_history": [
+        {
+          "date": "2026-12-05",
+          "price": 3295
         }
       ]
     },
