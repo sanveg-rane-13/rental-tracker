@@ -11987,3 +11987,19 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-05T18:01,2026-12-05 13:01,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-05T18:01,2026-12-05 13:01,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-05T18:01,2026-12-05 13:01,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-06T00:07,2026-12-05 19:07,Newport Rentals,Southampton,1908,1 Bedroom,listed,3588,,3540,,3588,Now,,765,,,2026-12-06,
+2026-12-06T00:07,2026-12-05 19:07,Newport Rentals,Beach,1223,1 Bedroom,delisted,4548,,4490,,4548,Now,,730,,1 Month Free,2026-09-24,
+2026-12-06T00:07,2026-12-05 19:07,Newport Rentals,Bisby,706,1 Bedroom,delisted,4323,,4265,,4323,Now,,795,,,2026-11-26,
+2026-12-06T00:07,2026-12-05 19:07,Newport Rentals,Southampton,1604,1 Bedroom,delisted,3620,,3572,,3620,Now,,851,,1 Month Free,2026-10-08,
+2026-12-06T00:07,2026-12-05 19:07,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-06T00:07,2026-12-05 19:07,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-06T00:07,2026-12-05 19:07,Avalon Cove,Avalon Cove,2219,1 Bedroom,available_change,3500,,3500,,,12/7/2026,12/6/2026,693,A2,20-month lease,2026-09-24,
+2026-12-06T00:07,2026-12-05 19:07,Avalon Cove,Avalon Cove,3143,1 Bedroom,available_change,3430,,3430,,,12/7/2026,12/6/2026,778,A18,21-month lease,2026-09-24,
+2026-12-06T00:07,2026-12-05 19:07,Avalon Cove,Avalon Cove,4117,1 Bedroom,available_change,3480,,3480,,,12/7/2026,12/6/2026,778,A18,21-month lease,2026-09-24,
+2026-12-06T00:07,2026-12-05 19:07,Avalon Cove,Avalon Cove,2128,1 Bedroom,available_change,3640,,3640,,,12/7/2026,12/6/2026,817,A8,21-month lease,2026-11-18,
+2026-12-06T00:07,2026-12-05 19:07,Avalon Cove,Avalon Cove,4403,1 Bedroom,available_change,4000,,4000,,,12/7/2026,12/6/2026,1039,A12,21-month lease,2026-10-17,
+2026-12-06T00:07,2026-12-05 19:07,Avalon Cove,Avalon Cove,5539,1 Bedroom,available_change,4290,,4290,,,12/7/2026,12/6/2026,1351,A14LP,20-month lease,2026-10-02,
+2026-12-06T00:07,2026-12-05 19:07,Avalon Cove,Avalon Cove,3138,1 Bedroom,delisted,3680,,3680,,,12/6/2026,,778,A5,21-month lease,2026-09-24,
+2026-12-06T00:07,2026-12-05 19:07,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-06T00:07,2026-12-05 19:07,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-06T00:07,2026-12-05 19:07,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed

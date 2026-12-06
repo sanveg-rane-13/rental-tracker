@@ -1,6 +1,6 @@
 {
   "property": "Avalon Cove",
-  "updated_at": "2026-12-05T18:01:24+00:00",
+  "updated_at": "2026-12-06T00:07:48+00:00",
   "units": {
     "Avalon Cove|1109": {
       "building": "Avalon Cove",
@@ -267,7 +267,7 @@
       "rent": null,
       "base_rent": 3640,
       "base_rent_max": null,
-      "available": "12/6/2026",
+      "available": "12/7/2026",
       "sqft": 817,
       "special": "21-month lease",
       "floor_plan": "A8",
@@ -290,7 +290,7 @@
       "rent": null,
       "base_rent": 3500,
       "base_rent_max": null,
-      "available": "12/6/2026",
+      "available": "12/7/2026",
       "sqft": 693,
       "special": "20-month lease",
       "floor_plan": "A2",
@@ -502,197 +502,6 @@
         }
       ]
     },
-    "Avalon Cove|3138": {
-      "building": "Avalon Cove",
-      "unit": "3138",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3680,
-      "base_rent_max": null,
-      "available": "12/6/2026",
-      "sqft": 778,
-      "special": "21-month lease",
-      "floor_plan": "A5",
-      "first_seen": "2026-09-24",
-      "price_history": [
-        {
-          "date": "2026-09-24",
-          "price": 4285
-        },
-        {
-          "date": "2026-09-27",
-          "price": 4310
-        },
-        {
-          "date": "2026-09-28",
-          "price": 4120
-        },
-        {
-          "date": "2026-09-30",
-          "price": 4115
-        },
-        {
-          "date": "2026-10-01",
-          "price": 4160
-        },
-        {
-          "date": "2026-10-02",
-          "price": 4125
-        },
-        {
-          "date": "2026-10-03",
-          "price": 4150
-        },
-        {
-          "date": "2026-10-04",
-          "price": 4115
-        },
-        {
-          "date": "2026-10-05",
-          "price": 4170
-        },
-        {
-          "date": "2026-10-06",
-          "price": 4190
-        },
-        {
-          "date": "2026-10-07",
-          "price": 4185
-        },
-        {
-          "date": "2026-10-08",
-          "price": 4180
-        },
-        {
-          "date": "2026-10-09",
-          "price": 4230
-        },
-        {
-          "date": "2026-10-12",
-          "price": 4160
-        },
-        {
-          "date": "2026-10-13",
-          "price": 4145
-        },
-        {
-          "date": "2026-10-14",
-          "price": 4135
-        },
-        {
-          "date": "2026-10-15",
-          "price": 4130
-        },
-        {
-          "date": "2026-10-16",
-          "price": 4150
-        },
-        {
-          "date": "2026-10-17",
-          "price": 4125
-        },
-        {
-          "date": "2026-10-18",
-          "price": 4110
-        },
-        {
-          "date": "2026-10-19",
-          "price": 4125
-        },
-        {
-          "date": "2026-10-20",
-          "price": 4115
-        },
-        {
-          "date": "2026-10-21",
-          "price": 4110
-        },
-        {
-          "date": "2026-10-23",
-          "price": 4105
-        },
-        {
-          "date": "2026-10-24",
-          "price": 4075
-        },
-        {
-          "date": "2026-10-25",
-          "price": 4070
-        },
-        {
-          "date": "2026-10-26",
-          "price": 4085
-        },
-        {
-          "date": "2026-10-27",
-          "price": 4065
-        },
-        {
-          "date": "2026-10-28",
-          "price": 4050
-        },
-        {
-          "date": "2026-10-29",
-          "price": 3920
-        },
-        {
-          "date": "2026-10-30",
-          "price": 3945
-        },
-        {
-          "date": "2026-10-31",
-          "price": 3880
-        },
-        {
-          "date": "2026-11-01",
-          "price": 3885
-        },
-        {
-          "date": "2026-11-02",
-          "price": 3915
-        },
-        {
-          "date": "2026-11-03",
-          "price": 3910
-        },
-        {
-          "date": "2026-11-04",
-          "price": 3895
-        },
-        {
-          "date": "2026-11-05",
-          "price": 3825
-        },
-        {
-          "date": "2026-11-07",
-          "price": 3835
-        },
-        {
-          "date": "2026-11-08",
-          "price": 3830
-        },
-        {
-          "date": "2026-11-09",
-          "price": 3845
-        },
-        {
-          "date": "2026-11-12",
-          "price": 3785
-        },
-        {
-          "date": "2026-11-14",
-          "price": 3780
-        },
-        {
-          "date": "2026-11-15",
-          "price": 3785
-        },
-        {
-          "date": "2026-12-04",
-          "price": 3680
-        }
-      ]
-    },
     "Avalon Cove|3143": {
       "building": "Avalon Cove",
       "unit": "3143",
@@ -700,7 +509,7 @@
       "rent": null,
       "base_rent": 3430,
       "base_rent_max": null,
-      "available": "12/6/2026",
+      "available": "12/7/2026",
       "sqft": 778,
       "special": "21-month lease",
       "floor_plan": "A18",
@@ -1097,7 +906,7 @@
       "rent": null,
       "base_rent": 3480,
       "base_rent_max": null,
-      "available": "12/6/2026",
+      "available": "12/7/2026",
       "sqft": 778,
       "special": "21-month lease",
       "floor_plan": "A18",
@@ -1256,7 +1065,7 @@
       "rent": null,
       "base_rent": 4000,
       "base_rent_max": null,
-      "available": "12/6/2026",
+      "available": "12/7/2026",
       "sqft": 1039,
       "special": "21-month lease",
       "floor_plan": "A12",
@@ -1964,7 +1773,7 @@
       "rent": null,
       "base_rent": 4290,
       "base_rent_max": null,
-      "available": "12/6/2026",
+      "available": "12/7/2026",
       "sqft": 1351,
       "special": "20-month lease",
       "floor_plan": "A14LP",
