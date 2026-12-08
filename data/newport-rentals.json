@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-07T13:30:51+00:00",
+  "updated_at": "2026-12-08T04:24:04+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -1702,29 +1702,6 @@
         {
           "date": "2026-12-07",
           "price": 4001
-        }
-      ]
-    },
-    "Atlantic|3604": {
-      "building": "Atlantic",
-      "unit": "3604",
-      "beds": "1 Bedroom",
-      "rent": 4096,
-      "base_rent": 4048,
-      "base_rent_max": null,
-      "available": "12/23/2026",
-      "sqft": 880,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-12-06",
-      "price_history": [
-        {
-          "date": "2026-12-06",
-          "price": 4095
-        },
-        {
-          "date": "2026-12-07",
-          "price": 4096
         }
       ]
     },
@@ -7391,225 +7368,6 @@
         }
       ]
     },
-    "Ellipse|3802": {
-      "building": "Ellipse",
-      "unit": "3802",
-      "beds": "1 Bedroom",
-      "rent": 4424,
-      "base_rent": 4366,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 757,
-      "special": "0.5 Month Free",
-      "floor_plan": null,
-      "first_seen": "2026-10-20",
-      "price_history": [
-        {
-          "date": "2026-10-20",
-          "price": 4922
-        },
-        {
-          "date": "2026-10-20",
-          "price": 4925
-        },
-        {
-          "date": "2026-10-21",
-          "price": 4902
-        },
-        {
-          "date": "2026-10-22",
-          "price": 4904
-        },
-        {
-          "date": "2026-10-23",
-          "price": 4906
-        },
-        {
-          "date": "2026-10-24",
-          "price": 4717
-        },
-        {
-          "date": "2026-10-24",
-          "price": 4713
-        },
-        {
-          "date": "2026-10-25",
-          "price": 4711
-        },
-        {
-          "date": "2026-10-26",
-          "price": 4708
-        },
-        {
-          "date": "2026-10-27",
-          "price": 4743
-        },
-        {
-          "date": "2026-10-28",
-          "price": 4656
-        },
-        {
-          "date": "2026-10-29",
-          "price": 4668
-        },
-        {
-          "date": "2026-10-30",
-          "price": 4665
-        },
-        {
-          "date": "2026-11-01",
-          "price": 4664
-        },
-        {
-          "date": "2026-11-02",
-          "price": 4645
-        },
-        {
-          "date": "2026-11-03",
-          "price": 4619
-        },
-        {
-          "date": "2026-11-04",
-          "price": 4597
-        },
-        {
-          "date": "2026-11-05",
-          "price": 4577
-        },
-        {
-          "date": "2026-11-06",
-          "price": 4584
-        },
-        {
-          "date": "2026-11-07",
-          "price": 4582
-        },
-        {
-          "date": "2026-11-08",
-          "price": 4554
-        },
-        {
-          "date": "2026-11-09",
-          "price": 4558
-        },
-        {
-          "date": "2026-11-10",
-          "price": 4556
-        },
-        {
-          "date": "2026-11-11",
-          "price": 4560
-        },
-        {
-          "date": "2026-11-12",
-          "price": 4480
-        },
-        {
-          "date": "2026-11-13",
-          "price": 4475
-        },
-        {
-          "date": "2026-11-14",
-          "price": 4375
-        },
-        {
-          "date": "2026-11-14",
-          "price": 4356
-        },
-        {
-          "date": "2026-11-15",
-          "price": 4371
-        },
-        {
-          "date": "2026-11-16",
-          "price": 4379
-        },
-        {
-          "date": "2026-11-17",
-          "price": 4279
-        },
-        {
-          "date": "2026-11-17",
-          "price": 4302
-        },
-        {
-          "date": "2026-11-18",
-          "price": 4313
-        },
-        {
-          "date": "2026-11-19",
-          "price": 4306
-        },
-        {
-          "date": "2026-11-20",
-          "price": 4304
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4297
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4287
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4274
-        },
-        {
-          "date": "2026-11-25",
-          "price": 4279
-        },
-        {
-          "date": "2026-11-26",
-          "price": 4270
-        },
-        {
-          "date": "2026-11-27",
-          "price": 4276
-        },
-        {
-          "date": "2026-11-28",
-          "price": 4270
-        },
-        {
-          "date": "2026-11-29",
-          "price": 4306
-        },
-        {
-          "date": "2026-11-30",
-          "price": 4329
-        },
-        {
-          "date": "2026-12-02",
-          "price": 4333
-        },
-        {
-          "date": "2026-12-03",
-          "price": 4353
-        },
-        {
-          "date": "2026-12-04",
-          "price": 4338
-        },
-        {
-          "date": "2026-12-04",
-          "price": 4361
-        },
-        {
-          "date": "2026-12-05",
-          "price": 4378
-        },
-        {
-          "date": "2026-12-06",
-          "price": 4409
-        },
-        {
-          "date": "2026-12-07",
-          "price": 4424
-        }
-      ]
-    },
     "Ellipse|602": {
       "building": "Ellipse",
       "unit": "602",
@@ -9386,7 +9144,7 @@
       "rent": 3301,
       "base_rent": 3288,
       "base_rent_max": null,
-      "available": "12/16/2026",
+      "available": "12/15/2026",
       "sqft": 821,
       "special": null,
       "floor_plan": null,
@@ -16129,90 +15887,60 @@
         }
       ]
     },
-    "Waterside Square North|707": {
+    "Waterside Square North|514": {
       "building": "Waterside Square North",
-      "unit": "707",
+      "unit": "514",
       "beds": "1 Bedroom",
-      "rent": 3229,
-      "base_rent": 3216,
+      "rent": 3319,
+      "base_rent": 3306,
       "base_rent_max": null,
-      "available": "12/25/2026",
-      "sqft": 738,
-      "special": "1 Month Free",
+      "available": "12/28/2026",
+      "sqft": 752,
+      "special": null,
       "floor_plan": null,
-      "first_seen": "2026-11-17",
+      "first_seen": "2026-12-08",
       "price_history": [
         {
-          "date": "2026-11-17",
-          "price": 3267
-        },
+          "date": "2026-12-08",
+          "price": 3319
+        }
+      ]
+    },
+    "Waterside Square South|1205": {
+      "building": "Waterside Square South",
+      "unit": "1205",
+      "beds": "1 Bedroom",
+      "rent": 3344,
+      "base_rent": 3331,
+      "base_rent_max": null,
+      "available": "2/11/2027",
+      "sqft": 684,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-08",
+      "price_history": [
         {
-          "date": "2026-11-18",
-          "price": 3271
-        },
+          "date": "2026-12-08",
+          "price": 3344
+        }
+      ]
+    },
+    "Waterside Square South|2216": {
+      "building": "Waterside Square South",
+      "unit": "2216",
+      "beds": "1 Bedroom",
+      "rent": 3389,
+      "base_rent": 3376,
+      "base_rent_max": null,
+      "available": "12/16/2026",
+      "sqft": 711,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-08",
+      "price_history": [
         {
-          "date": "2026-11-19",
-          "price": 3275
-        },
-        {
-          "date": "2026-11-21",
-          "price": 3269
-        },
-        {
-          "date": "2026-11-24",
-          "price": 3260
-        },
-        {
-          "date": "2026-11-24",
-          "price": 3250
-        },
-        {
-          "date": "2026-11-25",
-          "price": 3241
-        },
-        {
-          "date": "2026-11-26",
-          "price": 3232
-        },
-        {
-          "date": "2026-11-27",
-          "price": 3222
-        },
-        {
-          "date": "2026-11-28",
-          "price": 3214
-        },
-        {
-          "date": "2026-11-29",
-          "price": 3206
-        },
-        {
-          "date": "2026-11-30",
-          "price": 3200
-        },
-        {
-          "date": "2026-12-02",
-          "price": 3196
-        },
-        {
-          "date": "2026-12-03",
-          "price": 3243
-        },
-        {
-          "date": "2026-12-04",
-          "price": 3225
-        },
-        {
-          "date": "2026-12-04",
-          "price": 3228
-        },
-        {
-          "date": "2026-12-06",
-          "price": 3226
-        },
-        {
-          "date": "2026-12-07",
-          "price": 3229
+          "date": "2026-12-08",
+          "price": 3389
         }
       ]
     }

@@ -12245,3 +12245,23 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-07T13:30,2026-12-07 08:30,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-07T13:30,2026-12-07 08:30,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-07T13:30,2026-12-07 08:30,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-08T04:24,2026-12-07 23:24,Newport Rentals,Pacific,1401,1 Bedroom,available_change,3301,,3288,,3301,12/15/2026,12/16/2026,821,,,2026-12-03,
+2026-12-08T04:24,2026-12-07 23:24,Newport Rentals,Waterside Square North,514,1 Bedroom,listed,3319,,3306,,3319,12/28/2026,,752,,,2026-12-08,
+2026-12-08T04:24,2026-12-07 23:24,Newport Rentals,Waterside Square South,1205,1 Bedroom,listed,3344,,3331,,3344,2/11/2027,,684,,,2026-12-08,
+2026-12-08T04:24,2026-12-07 23:24,Newport Rentals,Waterside Square South,2216,1 Bedroom,listed,3389,,3376,,3389,12/16/2026,,711,,,2026-12-08,
+2026-12-08T04:24,2026-12-07 23:24,Newport Rentals,Atlantic,3604,1 Bedroom,delisted,4096,,4048,,4096,12/23/2026,,880,,,2026-12-06,
+2026-12-08T04:24,2026-12-07 23:24,Newport Rentals,Ellipse,3802,1 Bedroom,delisted,4424,,4366,,4424,Now,,757,,0.5 Month Free,2026-10-20,
+2026-12-08T04:24,2026-12-07 23:24,Newport Rentals,Waterside Square North,707,1 Bedroom,delisted,3229,,3216,,3229,12/25/2026,,738,,1 Month Free,2026-11-17,
+2026-12-08T04:24,2026-12-07 23:24,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-08T04:24,2026-12-07 23:24,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-08T04:24,2026-12-07 23:24,Avalon Cove,Avalon Cove,2219,1 Bedroom,available_change,3500,,3500,,,12/9/2026,12/8/2026,693,A2,20-month lease,2026-09-24,
+2026-12-08T04:24,2026-12-07 23:24,Avalon Cove,Avalon Cove,3143,1 Bedroom,available_change,3430,,3430,,,12/9/2026,12/8/2026,778,A18,21-month lease,2026-09-24,
+2026-12-08T04:24,2026-12-07 23:24,Avalon Cove,Avalon Cove,4117,1 Bedroom,available_change,3480,,3480,,,12/9/2026,12/8/2026,778,A18,21-month lease,2026-09-24,
+2026-12-08T04:24,2026-12-07 23:24,Avalon Cove,Avalon Cove,2128,1 Bedroom,available_change,3640,,3640,,,12/9/2026,12/8/2026,817,A8,21-month lease,2026-11-18,
+2026-12-08T04:24,2026-12-07 23:24,Avalon Cove,Avalon Cove,4403,1 Bedroom,available_change,4000,,4000,,,12/9/2026,12/8/2026,1039,A12,21-month lease,2026-10-17,
+2026-12-08T04:24,2026-12-07 23:24,Avalon Cove,Avalon Cove,5539,1 Bedroom,available_change,4290,,4290,,,12/9/2026,12/8/2026,1351,A14LP,20-month lease,2026-10-02,
+2026-12-08T04:24,2026-12-07 23:24,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-08T04:24,2026-12-07 23:24,IronState Properties,50 Columbus,4775277,1 Bedroom,delisted,3530,,3530,,,01/16/2027,,715,4775277,,2026-11-28,
+2026-12-08T04:24,2026-12-07 23:24,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-08T04:24,2026-12-07 23:24,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-08T04:24,2026-12-07 23:24,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
