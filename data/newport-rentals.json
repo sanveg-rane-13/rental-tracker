@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-08T18:30:36+00:00",
+  "updated_at": "2026-12-09T05:48:53+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -519,7 +519,7 @@
       "rent": 3913,
       "base_rent": 3865,
       "base_rent_max": null,
-      "available": "12/9/2026",
+      "available": "Now",
       "sqft": 796,
       "special": "1 Month Free",
       "floor_plan": null,
@@ -612,7 +612,7 @@
       "base_rent_max": null,
       "available": "Now",
       "sqft": 796,
-      "special": null,
+      "special": "1 Month Free",
       "floor_plan": null,
       "first_seen": "2026-12-07",
       "price_history": [
@@ -1025,6 +1025,25 @@
         {
           "date": "2026-12-08",
           "price": 3683
+        }
+      ]
+    },
+    "Atlantic|2304": {
+      "building": "Atlantic",
+      "unit": "2304",
+      "beds": "1 Bedroom",
+      "rent": 4033,
+      "base_rent": 3985,
+      "base_rent_max": null,
+      "available": "1/13/2027",
+      "sqft": 880,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-09",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 4033
         }
       ]
     },
@@ -2543,7 +2562,7 @@
       "base_rent_max": null,
       "available": "12/14/2026",
       "sqft": 711,
-      "special": null,
+      "special": "1 Month Free",
       "floor_plan": null,
       "first_seen": "2026-11-25",
       "price_history": [
@@ -5789,305 +5808,6 @@
         }
       ]
     },
-    "East Hampton|706": {
-      "building": "East Hampton",
-      "unit": "706",
-      "beds": "1 Bedroom",
-      "rent": 4048,
-      "base_rent": 4000,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 862,
-      "special": "1 Month Free",
-      "floor_plan": null,
-      "first_seen": "2026-09-24",
-      "price_history": [
-        {
-          "date": "2026-09-24",
-          "price": 4239
-        },
-        {
-          "date": "2026-09-24",
-          "price": 4248
-        },
-        {
-          "date": "2026-09-25",
-          "price": 4253
-        },
-        {
-          "date": "2026-09-26",
-          "price": 4254
-        },
-        {
-          "date": "2026-09-27",
-          "price": 4251
-        },
-        {
-          "date": "2026-09-29",
-          "price": 4253
-        },
-        {
-          "date": "2026-09-30",
-          "price": 4181
-        },
-        {
-          "date": "2026-10-01",
-          "price": 4176
-        },
-        {
-          "date": "2026-10-02",
-          "price": 4172
-        },
-        {
-          "date": "2026-10-03",
-          "price": 4170
-        },
-        {
-          "date": "2026-10-04",
-          "price": 4174
-        },
-        {
-          "date": "2026-10-05",
-          "price": 4173
-        },
-        {
-          "date": "2026-10-06",
-          "price": 4175
-        },
-        {
-          "date": "2026-10-07",
-          "price": 4186
-        },
-        {
-          "date": "2026-10-08",
-          "price": 4203
-        },
-        {
-          "date": "2026-10-12",
-          "price": 4245
-        },
-        {
-          "date": "2026-10-13",
-          "price": 4254
-        },
-        {
-          "date": "2026-10-14",
-          "price": 4183
-        },
-        {
-          "date": "2026-10-15",
-          "price": 4193
-        },
-        {
-          "date": "2026-10-16",
-          "price": 4192
-        },
-        {
-          "date": "2026-10-17",
-          "price": 4201
-        },
-        {
-          "date": "2026-10-18",
-          "price": 4203
-        },
-        {
-          "date": "2026-10-19",
-          "price": 4199
-        },
-        {
-          "date": "2026-10-20",
-          "price": 4202
-        },
-        {
-          "date": "2026-10-21",
-          "price": 4213
-        },
-        {
-          "date": "2026-10-22",
-          "price": 4225
-        },
-        {
-          "date": "2026-10-23",
-          "price": 4234
-        },
-        {
-          "date": "2026-10-24",
-          "price": 4249
-        },
-        {
-          "date": "2026-10-25",
-          "price": 4259
-        },
-        {
-          "date": "2026-10-26",
-          "price": 4269
-        },
-        {
-          "date": "2026-10-27",
-          "price": 4281
-        },
-        {
-          "date": "2026-10-28",
-          "price": 4209
-        },
-        {
-          "date": "2026-10-29",
-          "price": 4211
-        },
-        {
-          "date": "2026-11-01",
-          "price": 4212
-        },
-        {
-          "date": "2026-11-01",
-          "price": 4214
-        },
-        {
-          "date": "2026-11-02",
-          "price": 4224
-        },
-        {
-          "date": "2026-11-03",
-          "price": 4234
-        },
-        {
-          "date": "2026-11-04",
-          "price": 4245
-        },
-        {
-          "date": "2026-11-05",
-          "price": 4255
-        },
-        {
-          "date": "2026-11-06",
-          "price": 4268
-        },
-        {
-          "date": "2026-11-07",
-          "price": 4277
-        },
-        {
-          "date": "2026-11-08",
-          "price": 4275
-        },
-        {
-          "date": "2026-11-09",
-          "price": 4271
-        },
-        {
-          "date": "2026-11-11",
-          "price": 4275
-        },
-        {
-          "date": "2026-11-12",
-          "price": 4181
-        },
-        {
-          "date": "2026-11-14",
-          "price": 4083
-        },
-        {
-          "date": "2026-11-14",
-          "price": 4084
-        },
-        {
-          "date": "2026-11-15",
-          "price": 4085
-        },
-        {
-          "date": "2026-11-16",
-          "price": 4087
-        },
-        {
-          "date": "2026-11-17",
-          "price": 3988
-        },
-        {
-          "date": "2026-11-17",
-          "price": 3989
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3988
-        },
-        {
-          "date": "2026-11-19",
-          "price": 3989
-        },
-        {
-          "date": "2026-11-20",
-          "price": 4004
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4022
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4054
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4061
-        },
-        {
-          "date": "2026-11-25",
-          "price": 4050
-        },
-        {
-          "date": "2026-11-26",
-          "price": 4051
-        },
-        {
-          "date": "2026-11-27",
-          "price": 4060
-        },
-        {
-          "date": "2026-11-28",
-          "price": 4052
-        },
-        {
-          "date": "2026-11-29",
-          "price": 4050
-        },
-        {
-          "date": "2026-11-30",
-          "price": 4052
-        },
-        {
-          "date": "2026-12-02",
-          "price": 4063
-        },
-        {
-          "date": "2026-12-03",
-          "price": 4067
-        },
-        {
-          "date": "2026-12-04",
-          "price": 4053
-        },
-        {
-          "date": "2026-12-04",
-          "price": 4048
-        },
-        {
-          "date": "2026-12-05",
-          "price": 4050
-        },
-        {
-          "date": "2026-12-06",
-          "price": 4045
-        },
-        {
-          "date": "2026-12-07",
-          "price": 4046
-        },
-        {
-          "date": "2026-12-08",
-          "price": 4048
-        }
-      ]
-    },
     "East Hampton|809": {
       "building": "East Hampton",
       "unit": "809",
@@ -9163,49 +8883,6 @@
         {
           "date": "2026-12-07",
           "price": 3291
-        }
-      ]
-    },
-    "Pacific|1401": {
-      "building": "Pacific",
-      "unit": "1401",
-      "beds": "1 Bedroom",
-      "rent": 3303,
-      "base_rent": 3290,
-      "base_rent_max": null,
-      "available": "12/15/2026",
-      "sqft": 821,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-12-03",
-      "price_history": [
-        {
-          "date": "2026-12-03",
-          "price": 3322
-        },
-        {
-          "date": "2026-12-04",
-          "price": 3308
-        },
-        {
-          "date": "2026-12-04",
-          "price": 3303
-        },
-        {
-          "date": "2026-12-05",
-          "price": 3305
-        },
-        {
-          "date": "2026-12-06",
-          "price": 3300
-        },
-        {
-          "date": "2026-12-07",
-          "price": 3301
-        },
-        {
-          "date": "2026-12-08",
-          "price": 3303
         }
       ]
     },
@@ -13110,7 +12787,7 @@
       "base_rent_max": null,
       "available": "Now",
       "sqft": 765,
-      "special": null,
+      "special": "1 Month Free",
       "floor_plan": null,
       "first_seen": "2026-12-06",
       "price_history": [
@@ -16073,7 +15750,7 @@
       "base_rent_max": null,
       "available": "12/28/2026",
       "sqft": 752,
-      "special": null,
+      "special": "1 Month Free",
       "floor_plan": null,
       "first_seen": "2026-12-08",
       "price_history": [
@@ -16096,7 +15773,7 @@
       "base_rent_max": null,
       "available": "2/11/2027",
       "sqft": 684,
-      "special": null,
+      "special": "1 Month Free",
       "floor_plan": null,
       "first_seen": "2026-12-08",
       "price_history": [
@@ -16119,7 +15796,7 @@
       "base_rent_max": null,
       "available": "12/16/2026",
       "sqft": 711,
-      "special": null,
+      "special": "1 Month Free",
       "floor_plan": null,
       "first_seen": "2026-12-08",
       "price_history": [
