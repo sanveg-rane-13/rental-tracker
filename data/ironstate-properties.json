@@ -1,6 +1,6 @@
 {
   "property": "IronState Properties",
-  "updated_at": "2026-12-09T21:04:05+00:00",
+  "updated_at": "2026-12-10T09:40:48+00:00",
   "units": {
     "50 Columbus|4775840": {
       "building": "50 Columbus",
@@ -26,7 +26,7 @@
       "unit": "4775841",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4230,
+      "base_rent": 4060,
       "base_rent_max": null,
       "available": null,
       "sqft": 840,
@@ -37,6 +37,10 @@
         {
           "date": "2026-10-28",
           "price": 4230
+        },
+        {
+          "date": "2026-12-10",
+          "price": 4060
         }
       ]
     },

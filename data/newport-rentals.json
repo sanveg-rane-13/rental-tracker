@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-09T21:04:05+00:00",
+  "updated_at": "2026-12-10T09:40:48+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -4228,25 +4228,6 @@
         {
           "date": "2026-12-09",
           "price": 4451
-        }
-      ]
-    },
-    "East Hampton|1006": {
-      "building": "East Hampton",
-      "unit": "1006",
-      "beds": "1 Bedroom",
-      "rent": 3837,
-      "base_rent": 3789,
-      "base_rent_max": null,
-      "available": "12/20/2026",
-      "sqft": 862,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-12-09",
-      "price_history": [
-        {
-          "date": "2026-12-09",
-          "price": 3837
         }
       ]
     },
