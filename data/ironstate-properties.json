@@ -1,7 +1,26 @@
 {
   "property": "IronState Properties",
-  "updated_at": "2026-12-11T05:53:51+00:00",
+  "updated_at": "2026-12-11T23:33:35+00:00",
   "units": {
+    "50 Columbus|4775281": {
+      "building": "50 Columbus",
+      "unit": "4775281",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3825,
+      "base_rent_max": null,
+      "available": "02/10/2027",
+      "sqft": 781,
+      "special": null,
+      "floor_plan": "4775281",
+      "first_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 3825
+        }
+      ]
+    },
     "50 Columbus|4775840": {
       "building": "50 Columbus",
       "unit": "4775840",
@@ -82,22 +101,22 @@
         }
       ]
     },
-    "90 Columbus|2442564": {
+    "90 Columbus|2442541": {
       "building": "90 Columbus",
-      "unit": "2442564",
+      "unit": "2442541",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4080,
+      "base_rent": 3505,
       "base_rent_max": null,
-      "available": null,
-      "sqft": 690,
+      "available": "03/11/2027",
+      "sqft": 583,
       "special": null,
-      "floor_plan": "2442564",
-      "first_seen": "2026-11-11",
+      "floor_plan": "2442541",
+      "first_seen": "2026-12-11",
       "price_history": [
         {
-          "date": "2026-11-11",
-          "price": 4080
+          "date": "2026-12-11",
+          "price": 3505
         }
       ]
     },
@@ -163,7 +182,7 @@
       "unit": "2442631",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4290,
+      "base_rent": 4280,
       "base_rent_max": null,
       "available": null,
       "sqft": 708,
@@ -174,6 +193,10 @@
         {
           "date": "2026-10-26",
           "price": 4290
+        },
+        {
+          "date": "2026-12-11",
+          "price": 4280
         }
       ]
     },
