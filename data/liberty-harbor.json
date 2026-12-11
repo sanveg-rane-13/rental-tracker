@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-10T09:40:48+00:00",
+  "updated_at": "2026-12-11T05:53:50+00:00",
   "units": {
     "333 Grand|1112": {
       "building": "333 Grand",
@@ -9,7 +9,7 @@
       "rent": null,
       "base_rent": 3570,
       "base_rent_max": null,
-      "available": "12/11/2026",
+      "available": "Now",
       "sqft": 743,
       "special": "discounted",
       "floor_plan": null,
@@ -76,6 +76,44 @@
         }
       ]
     },
+    "333 Grand|910": {
+      "building": "333 Grand",
+      "unit": "910",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3595,
+      "base_rent_max": null,
+      "available": "1/11/2027",
+      "sqft": 743,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 3595
+        }
+      ]
+    },
+    "50 Regent|1013": {
+      "building": "50 Regent",
+      "unit": "1013",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3650,
+      "base_rent_max": null,
+      "available": "1/16/2027",
+      "sqft": 667,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 3650
+        }
+      ]
+    },
     "50 Regent|220": {
       "building": "50 Regent",
       "unit": "220",
@@ -102,7 +140,7 @@
       "rent": null,
       "base_rent": 3140,
       "base_rent_max": null,
-      "available": "12/11/2026",
+      "available": "Now",
       "sqft": 667,
       "special": "discounted",
       "floor_plan": null,
@@ -127,29 +165,6 @@
         {
           "date": "2026-12-03",
           "price": 3140
-        }
-      ]
-    },
-    "50 Regent|710": {
-      "building": "50 Regent",
-      "unit": "710",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3395,
-      "base_rent_max": null,
-      "available": "1/11/2027",
-      "sqft": 667,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-11-18",
-      "price_history": [
-        {
-          "date": "2026-11-18",
-          "price": 3595
-        },
-        {
-          "date": "2026-12-03",
-          "price": 3395
         }
       ]
     },
@@ -260,7 +275,7 @@
       "rent": null,
       "base_rent": 3545,
       "base_rent_max": null,
-      "available": "12/11/2026",
+      "available": "Now",
       "sqft": 594,
       "special": null,
       "floor_plan": null,
@@ -300,7 +315,7 @@
       "unit": "203",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3490,
+      "base_rent": 3345,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 628,
@@ -319,6 +334,10 @@
         {
           "date": "2026-11-18",
           "price": 3490
+        },
+        {
+          "date": "2026-12-11",
+          "price": 3345
         }
       ]
     },
@@ -327,7 +346,7 @@
       "unit": "401",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3430,
+      "base_rent": 3390,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 673,
@@ -342,6 +361,10 @@
         {
           "date": "2026-11-18",
           "price": 3430
+        },
+        {
+          "date": "2026-12-11",
+          "price": 3390
         }
       ]
     },
