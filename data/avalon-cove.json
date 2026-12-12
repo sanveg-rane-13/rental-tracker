@@ -1,13 +1,13 @@
 {
   "property": "Avalon Cove",
-  "updated_at": "2026-12-11T23:33:35+00:00",
+  "updated_at": "2026-12-12T14:50:02+00:00",
   "units": {
     "Avalon Cove|1109": {
       "building": "Avalon Cove",
       "unit": "1109",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3885,
+      "base_rent": 3880,
       "base_rent_max": null,
       "available": "1/19/2027",
       "sqft": 778,
@@ -130,6 +130,10 @@
         {
           "date": "2026-12-11",
           "price": 3885
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3880
         }
       ]
     },
@@ -315,7 +319,7 @@
       "rent": null,
       "base_rent": 3650,
       "base_rent_max": null,
-      "available": "12/12/2026",
+      "available": "12/13/2026",
       "sqft": 817,
       "special": "10-month lease",
       "floor_plan": "A8",
@@ -342,7 +346,7 @@
       "rent": null,
       "base_rent": 3575,
       "base_rent_max": null,
-      "available": "12/12/2026",
+      "available": "12/13/2026",
       "sqft": 693,
       "special": "10-month lease",
       "floor_plan": "A2",
@@ -565,7 +569,7 @@
       "rent": null,
       "base_rent": 3440,
       "base_rent_max": null,
-      "available": "12/12/2026",
+      "available": "12/13/2026",
       "sqft": 778,
       "special": "10-month lease",
       "floor_plan": "A18",
@@ -1014,7 +1018,7 @@
       "rent": null,
       "base_rent": 3490,
       "base_rent_max": null,
-      "available": "12/12/2026",
+      "available": "12/13/2026",
       "sqft": 778,
       "special": "10-month lease",
       "floor_plan": "A18",
@@ -1794,7 +1798,7 @@
       "rent": null,
       "base_rent": 4365,
       "base_rent_max": null,
-      "available": "12/12/2026",
+      "available": "12/13/2026",
       "sqft": 1351,
       "special": "10-month lease",
       "floor_plan": "A14LP",
