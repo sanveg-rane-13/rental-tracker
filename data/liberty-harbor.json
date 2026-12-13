@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-12T14:50:02+00:00",
+  "updated_at": "2026-12-13T05:58:03+00:00",
   "units": {
     "333 Grand|1112": {
       "building": "333 Grand",
@@ -133,41 +133,6 @@
         }
       ]
     },
-    "50 Regent|306": {
-      "building": "50 Regent",
-      "unit": "306",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3140,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 667,
-      "special": "discounted",
-      "floor_plan": null,
-      "first_seen": "2026-11-02",
-      "price_history": [
-        {
-          "date": "2026-11-02",
-          "price": 3500
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3425
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3500
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3425
-        },
-        {
-          "date": "2026-12-03",
-          "price": 3140
-        }
-      ]
-    },
     "50 Regent|614": {
       "building": "50 Regent",
       "unit": "614",
@@ -192,7 +157,7 @@
       "unit": "713",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3112,
+      "base_rent": 3140,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 667,
@@ -211,6 +176,10 @@
         {
           "date": "2026-12-03",
           "price": 3112
+        },
+        {
+          "date": "2026-12-13",
+          "price": 3140
         }
       ]
     },
@@ -384,29 +353,6 @@
         {
           "date": "2026-12-11",
           "price": 3390
-        }
-      ]
-    },
-    "The Zenith|512": {
-      "building": "The Zenith",
-      "unit": "512",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3095,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 731,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-12-05",
-      "price_history": [
-        {
-          "date": "2026-12-05",
-          "price": 3295
-        },
-        {
-          "date": "2026-12-09",
-          "price": 3095
         }
       ]
     },
