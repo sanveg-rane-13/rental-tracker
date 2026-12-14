@@ -1,13 +1,13 @@
 {
   "property": "Avalon Cove",
-  "updated_at": "2026-12-13T21:40:57+00:00",
+  "updated_at": "2026-12-14T14:10:31+00:00",
   "units": {
     "Avalon Cove|1109": {
       "building": "Avalon Cove",
       "unit": "1109",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3880,
+      "base_rent": 3940,
       "base_rent_max": null,
       "available": "1/19/2027",
       "sqft": 778,
@@ -134,6 +134,10 @@
         {
           "date": "2026-12-12",
           "price": 3880
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3940
         }
       ]
     },
@@ -142,7 +146,7 @@
       "unit": "2121",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3675,
+      "base_rent": 3725,
       "base_rent_max": null,
       "available": "12/29/2026",
       "sqft": 818,
@@ -309,6 +313,10 @@
         {
           "date": "2026-12-11",
           "price": 3675
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3725
         }
       ]
     },
@@ -319,7 +327,7 @@
       "rent": null,
       "base_rent": 3650,
       "base_rent_max": null,
-      "available": "12/14/2026",
+      "available": "12/15/2026",
       "sqft": 817,
       "special": "10-month lease",
       "floor_plan": "A8",
@@ -346,7 +354,7 @@
       "rent": null,
       "base_rent": 3575,
       "base_rent_max": null,
-      "available": "12/14/2026",
+      "available": "12/15/2026",
       "sqft": 693,
       "special": "10-month lease",
       "floor_plan": "A2",
@@ -569,7 +577,7 @@
       "rent": null,
       "base_rent": 3440,
       "base_rent_max": null,
-      "available": "12/14/2026",
+      "available": "12/15/2026",
       "sqft": 778,
       "special": "10-month lease",
       "floor_plan": "A18",
@@ -766,7 +774,7 @@
       "unit": "3151",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3595,
+      "base_rent": 3645,
       "base_rent_max": null,
       "available": "12/30/2026",
       "sqft": 778,
@@ -857,6 +865,10 @@
         {
           "date": "2026-12-11",
           "price": 3595
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3645
         }
       ]
     },
@@ -865,7 +877,7 @@
       "unit": "3238",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3930,
+      "base_rent": 3980,
       "base_rent_max": null,
       "available": "1/5/2027",
       "sqft": 790,
@@ -1008,6 +1020,10 @@
         {
           "date": "2026-12-11",
           "price": 3930
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3980
         }
       ]
     },
@@ -1018,7 +1034,7 @@
       "rent": null,
       "base_rent": 3490,
       "base_rent_max": null,
-      "available": "12/14/2026",
+      "available": "12/15/2026",
       "sqft": 778,
       "special": "10-month lease",
       "floor_plan": "A18",
@@ -1179,7 +1195,7 @@
       "unit": "5123",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3750,
+      "base_rent": 3800,
       "base_rent_max": null,
       "available": "1/8/2027",
       "sqft": 818,
@@ -1382,6 +1398,10 @@
         {
           "date": "2026-12-11",
           "price": 3750
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3800
         }
       ]
     },
@@ -1390,7 +1410,7 @@
       "unit": "5235",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3795,
+      "base_rent": 3845,
       "base_rent_max": null,
       "available": "1/8/2027",
       "sqft": 818,
@@ -1565,6 +1585,10 @@
         {
           "date": "2026-12-11",
           "price": 3795
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3845
         }
       ]
     },
@@ -1573,7 +1597,7 @@
       "unit": "5239",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3845,
+      "base_rent": 3895,
       "base_rent_max": null,
       "available": "12/22/2026",
       "sqft": 832,
@@ -1788,6 +1812,10 @@
         {
           "date": "2026-12-11",
           "price": 3845
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3895
         }
       ]
     },
@@ -1798,7 +1826,7 @@
       "rent": null,
       "base_rent": 4365,
       "base_rent_max": null,
-      "available": "12/14/2026",
+      "available": "12/15/2026",
       "sqft": 1351,
       "special": "10-month lease",
       "floor_plan": "A14LP",
@@ -2019,7 +2047,7 @@
       "unit": "6132",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3750,
+      "base_rent": 3800,
       "base_rent_max": null,
       "available": "1/7/2027",
       "sqft": 817,
@@ -2230,6 +2258,10 @@
         {
           "date": "2026-12-11",
           "price": 3750
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3800
         }
       ]
     }
