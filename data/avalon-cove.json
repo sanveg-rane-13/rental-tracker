@@ -1,13 +1,13 @@
 {
   "property": "Avalon Cove",
-  "updated_at": "2026-12-17T00:07:14+00:00",
+  "updated_at": "2026-12-17T13:09:17+00:00",
   "units": {
     "Avalon Cove|1109": {
       "building": "Avalon Cove",
       "unit": "1109",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3920,
+      "base_rent": 3930,
       "base_rent_max": null,
       "available": "1/19/2027",
       "sqft": 778,
@@ -146,6 +146,10 @@
         {
           "date": "2026-12-16",
           "price": 3920
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3930
         }
       ]
     },
@@ -154,7 +158,7 @@
       "unit": "2121",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3705,
+      "base_rent": 3715,
       "base_rent_max": null,
       "available": "12/29/2026",
       "sqft": 818,
@@ -333,6 +337,10 @@
         {
           "date": "2026-12-16",
           "price": 3705
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3715
         }
       ]
     },
@@ -790,7 +798,7 @@
       "unit": "3151",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3625,
+      "base_rent": 3635,
       "base_rent_max": null,
       "available": "12/30/2026",
       "sqft": 778,
@@ -893,6 +901,10 @@
         {
           "date": "2026-12-16",
           "price": 3625
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3635
         }
       ]
     },
@@ -901,7 +913,7 @@
       "unit": "3238",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3960,
+      "base_rent": 3970,
       "base_rent_max": null,
       "available": "1/5/2027",
       "sqft": 790,
@@ -1056,6 +1068,10 @@
         {
           "date": "2026-12-16",
           "price": 3960
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3970
         }
       ]
     },
@@ -1227,7 +1243,7 @@
       "unit": "5123",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3780,
+      "base_rent": 3790,
       "base_rent_max": null,
       "available": "1/8/2027",
       "sqft": 818,
@@ -1442,6 +1458,10 @@
         {
           "date": "2026-12-16",
           "price": 3780
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3790
         }
       ]
     },
@@ -1450,7 +1470,7 @@
       "unit": "5235",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3825,
+      "base_rent": 3835,
       "base_rent_max": null,
       "available": "1/8/2027",
       "sqft": 818,
@@ -1637,6 +1657,10 @@
         {
           "date": "2026-12-16",
           "price": 3825
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3835
         }
       ]
     },
@@ -1645,7 +1669,7 @@
       "unit": "5239",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3875,
+      "base_rent": 3885,
       "base_rent_max": null,
       "available": "12/22/2026",
       "sqft": 832,
@@ -1872,6 +1896,10 @@
         {
           "date": "2026-12-16",
           "price": 3875
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3885
         }
       ]
     },
@@ -2103,7 +2131,7 @@
       "unit": "6132",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3780,
+      "base_rent": 3790,
       "base_rent_max": null,
       "available": "1/7/2027",
       "sqft": 817,
@@ -2326,6 +2354,10 @@
         {
           "date": "2026-12-16",
           "price": 3780
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3790
         }
       ]
     }
