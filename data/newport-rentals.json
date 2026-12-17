@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-17T13:09:17+00:00",
+  "updated_at": "2026-12-17T19:44:59+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -10256,6 +10256,25 @@
         {
           "date": "2026-12-17",
           "price": 3716
+        }
+      ]
+    },
+    "Southampton|1404": {
+      "building": "Southampton",
+      "unit": "1404",
+      "beds": "1 Bedroom",
+      "rent": 3726,
+      "base_rent": 3678,
+      "base_rent_max": null,
+      "available": "Now",
+      "sqft": 851,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-17",
+      "price_history": [
+        {
+          "date": "2026-12-17",
+          "price": 3726
         }
       ]
     },
