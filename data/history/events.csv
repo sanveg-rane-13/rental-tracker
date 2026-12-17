@@ -13224,3 +13224,20 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-16T17:15,2026-12-16 12:15,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-16T17:15,2026-12-16 12:15,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-16T17:15,2026-12-16 12:15,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T00:07,2026-12-16 19:07,Newport Rentals,Pacific,1911,1 Bedroom,delisted,3530,,3517,,3530,Now,,773,,1 Month Free,2026-10-12,
+2026-12-17T00:07,2026-12-16 19:07,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T00:07,2026-12-16 19:07,Liberty Harbor,88 Regent,714,1 Bedroom,available_change,3545,,3545,,,12/26/2026,Now,594,,,2026-10-07,
+2026-12-17T00:07,2026-12-16 19:07,Liberty Harbor,50 Regent,516,1 Bedroom,listed,3400,,3400,,,3/11/2027,,607,,,2026-12-17,
+2026-12-17T00:07,2026-12-16 19:07,Liberty Harbor,333 Grand,212,1 Bedroom,listed,3708,,3708,,,3/5/2027,,727,,,2026-12-17,
+2026-12-17T00:07,2026-12-16 19:07,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T00:07,2026-12-16 19:07,Avalon Cove,Avalon Cove,2219,1 Bedroom,available_change,3575,,3575,,,12/18/2026,12/17/2026,693,A2,10-month lease,2026-09-24,
+2026-12-17T00:07,2026-12-16 19:07,Avalon Cove,Avalon Cove,3143,1 Bedroom,available_change,3440,,3440,,,12/18/2026,12/17/2026,778,A18,10-month lease,2026-09-24,
+2026-12-17T00:07,2026-12-16 19:07,Avalon Cove,Avalon Cove,4117,1 Bedroom,available_change,3490,,3490,,,12/18/2026,12/17/2026,778,A18,10-month lease,2026-09-24,
+2026-12-17T00:07,2026-12-16 19:07,Avalon Cove,Avalon Cove,2128,1 Bedroom,available_change,3650,,3650,,,12/18/2026,12/17/2026,817,A8,10-month lease,2026-11-18,
+2026-12-17T00:07,2026-12-16 19:07,Avalon Cove,Avalon Cove,5539,1 Bedroom,available_change,4365,,4365,,,12/18/2026,12/17/2026,1351,A14LP,10-month lease,2026-10-02,
+2026-12-17T00:07,2026-12-16 19:07,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T00:07,2026-12-16 19:07,IronState Properties,The Gotham,5059868,1 Bedroom,price_change,3310,3425,3310,,,,,708,5059868,,2026-09-27,
+2026-12-17T00:07,2026-12-16 19:07,IronState Properties,70 Columbus,2042227,1 Bedroom,listed,3470,,3470,,,02/05/2027,,724,2042227,,2026-12-17,
+2026-12-17T00:07,2026-12-16 19:07,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T00:07,2026-12-16 19:07,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T00:07,2026-12-16 19:07,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
