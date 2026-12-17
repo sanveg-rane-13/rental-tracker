@@ -13241,3 +13241,10 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-17T00:07,2026-12-16 19:07,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-17T00:07,2026-12-16 19:07,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-17T00:07,2026-12-16 19:07,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T05:54,2026-12-17 00:54,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T05:54,2026-12-17 00:54,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T05:54,2026-12-17 00:54,Avalon Cove,,,,site_failed,,,,,,,,,,,,"HTTPSConnectionPool(host='api.avalonbay.com', port=443): Max retries exceeded with url: /json/reply/ApartmentSearch?communityCode=NJ002 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.avalon"
+2026-12-17T05:54,2026-12-17 00:54,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T05:54,2026-12-17 00:54,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T05:54,2026-12-17 00:54,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-17T05:54,2026-12-17 00:54,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
