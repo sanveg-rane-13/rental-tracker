@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-18T09:39:01+00:00",
+  "updated_at": "2026-12-18T17:43:33+00:00",
   "units": {
     "333 Grand|1112": {
       "building": "333 Grand",
@@ -46,7 +46,7 @@
       "unit": "212",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3708,
+      "base_rent": 3545,
       "base_rent_max": null,
       "available": "3/5/2027",
       "sqft": 727,
@@ -57,6 +57,10 @@
         {
           "date": "2026-12-17",
           "price": 3708
+        },
+        {
+          "date": "2026-12-18",
+          "price": 3545
         }
       ]
     },
@@ -65,7 +69,7 @@
       "unit": "903",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3277,
+      "base_rent": 3250,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 643,
@@ -92,6 +96,10 @@
         {
           "date": "2026-11-18",
           "price": 3277
+        },
+        {
+          "date": "2026-12-18",
+          "price": 3250
         }
       ]
     },
@@ -171,6 +179,25 @@
         }
       ]
     },
+    "50 Regent|620": {
+      "building": "50 Regent",
+      "unit": "620",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3300,
+      "base_rent_max": null,
+      "available": "Now",
+      "sqft": 667,
+      "special": "discounted",
+      "floor_plan": null,
+      "first_seen": "2026-12-18",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 3300
+        }
+      ]
+    },
     "50 Regent|713": {
       "building": "50 Regent",
       "unit": "713",
@@ -230,6 +257,25 @@
         {
           "date": "2026-11-18",
           "price": 3795
+        }
+      ]
+    },
+    "88 Regent|2402": {
+      "building": "88 Regent",
+      "unit": "2402",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3966,
+      "base_rent_max": null,
+      "available": "2/11/2027",
+      "sqft": 571,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-18",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 3966
         }
       ]
     },
