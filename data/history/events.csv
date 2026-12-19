@@ -13548,3 +13548,33 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-19T12:12,2026-12-19 07:12,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-19T12:12,2026-12-19 07:12,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-19T12:12,2026-12-19 07:12,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,East Hampton,1611,1 Bedroom,price_change,3531,3515,3483,,3531,Now,,743,,0.5 Month Free,2026-11-03,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,East Hampton,1011,1 Bedroom,price_change,3571,3555,3523,,3571,Now,,743,,0.5 Month Free,2026-10-12,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Pacific,1502,1 Bedroom,price_change,3586,3570,3573,,3586,12/25/2026,,764,,1 Month Free,2026-10-22,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Pacific,1802,1 Bedroom,price_change,3601,3585,3588,,3601,Now,,764,,1 Month Free,2026-11-27,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Pacific,1507,1 Bedroom,listed,3661,,3648,,3661,12/30/2026,,841,,,2026-12-19,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,East Hampton,615,1 Bedroom,price_change,3746,3730,3698,,3746,Now,,828,,0.5 Month Free,2026-10-02,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Pacific,2008,1 Bedroom,price_change,3711,3695,3698,,3711,Now,,808,,1 Month Free,2026-09-24,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,East Hampton,301,1 Bedroom,price_change,3756,3740,3708,,3756,Now,,862,,0.5 Month Free,2026-10-14,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Pacific,806,1 Bedroom,price_change,3781,3765,3768,,3781,Now,,799,,1 Month Free,2026-10-23,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,East Hampton,1908,1 Bedroom,price_change,3896,3879,3848,,3896,2/28/2027,,832,,,2026-12-19,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Pacific,1907,1 Bedroom,price_change,3931,3915,3918,,3931,Now,,841,,1 Month Free,2026-09-24,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Ellipse,210,1 Bedroom,price_change,4204,4221,4146,,4204,12/20/2026,,802,,0.5 Month Free,2026-10-27,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Laguna,207,1 Bedroom,price_change,4254,4271,4196,,4254,1/23/2027,,776,,,2026-11-17,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Ellipse,602,1 Bedroom,price_change,4264,4281,4206,,4264,Now,,755,,0.5 Month Free,2026-10-20,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Ellipse,2306,1 Bedroom,price_change,4304,4321,4246,,4304,1/8/2027,,742,,0.5 Month Free,2026-11-14,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Ellipse,2202,1 Bedroom,price_change,4364,4381,4306,,4364,Now,,753,,0.5 Month Free,2026-09-24,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Laguna,505,1 Bedroom,price_change,4394,4411,4336,,4394,Now,,759,,,2026-12-18,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Laguna,1707,1 Bedroom,price_change,4424,4441,4366,,4424,12/31/2026,,776,,,2026-12-02,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Ellipse,2601,1 Bedroom,price_change,4434,4451,4376,,4434,1/31/2027,,825,,,2026-12-19,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Ellipse,3802,1 Bedroom,price_change,4444,4461,4386,,4444,Now,,757,,0.5 Month Free,2026-12-09,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Ellipse,3401,1 Bedroom,price_change,4474,4491,4416,,4474,12/23/2026,,835,,,2026-12-19,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Laguna,1402,1 Bedroom,price_change,4519,4536,4461,,4519,12/22/2026,,819,,,2026-10-15,
+2026-12-19T17:09,2026-12-19 12:09,Newport Rentals,Laguna,1610,1 Bedroom,price_change,4579,4596,4521,,4579,Now,,838,,,2026-11-05,
+2026-12-19T17:09,2026-12-19 12:09,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-19T17:09,2026-12-19 12:09,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-19T17:09,2026-12-19 12:09,Avalon Cove,Avalon Cove,5123,1 Bedroom,delisted,3795,,3795,,,1/8/2027,,818,A10,15-month lease,2026-10-08,
+2026-12-19T17:09,2026-12-19 12:09,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-19T17:09,2026-12-19 12:09,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-19T17:09,2026-12-19 12:09,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-19T17:09,2026-12-19 12:09,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
