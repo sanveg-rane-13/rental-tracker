@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-18T22:00:25+00:00",
+  "updated_at": "2026-12-19T05:15:30+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -4758,6 +4758,25 @@
         }
       ]
     },
+    "East Hampton|1908": {
+      "building": "East Hampton",
+      "unit": "1908",
+      "beds": "1 Bedroom",
+      "rent": 3879,
+      "base_rent": 3831,
+      "base_rent_max": null,
+      "available": "2/28/2027",
+      "sqft": 832,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-19",
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 3879
+        }
+      ]
+    },
     "East Hampton|301": {
       "building": "East Hampton",
       "unit": "301",
@@ -6077,6 +6096,44 @@
         }
       ]
     },
+    "Ellipse|2601": {
+      "building": "Ellipse",
+      "unit": "2601",
+      "beds": "1 Bedroom",
+      "rent": 4451,
+      "base_rent": 4393,
+      "base_rent_max": null,
+      "available": "1/31/2027",
+      "sqft": 825,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-19",
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 4451
+        }
+      ]
+    },
+    "Ellipse|3401": {
+      "building": "Ellipse",
+      "unit": "3401",
+      "beds": "1 Bedroom",
+      "rent": 4491,
+      "base_rent": 4433,
+      "base_rent_max": null,
+      "available": "12/23/2026",
+      "sqft": 835,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-19",
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 4491
+        }
+      ]
+    },
     "Ellipse|3802": {
       "building": "Ellipse",
       "unit": "3802",
@@ -7094,7 +7151,7 @@
       "rent": 4411,
       "base_rent": 4353,
       "base_rent_max": null,
-      "available": "12/19/2026",
+      "available": "Now",
       "sqft": 759,
       "special": null,
       "floor_plan": null,
@@ -8667,7 +8724,7 @@
       "rent": 3725,
       "base_rent": 3677,
       "base_rent_max": null,
-      "available": "12/19/2026",
+      "available": "Now",
       "sqft": 818,
       "special": "1 Month Free",
       "floor_plan": null,
@@ -9906,6 +9963,25 @@
         {
           "date": "2026-12-18",
           "price": 3725
+        }
+      ]
+    },
+    "Southampton|1408": {
+      "building": "Southampton",
+      "unit": "1408",
+      "beds": "1 Bedroom",
+      "rent": 3675,
+      "base_rent": 3627,
+      "base_rent_max": null,
+      "available": "Now",
+      "sqft": 765,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-19",
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 3675
         }
       ]
     },
