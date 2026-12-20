@@ -13689,3 +13689,30 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-20T12:20,2026-12-20 07:20,Lenox,,512,1 Bedroom,listed,4563,,4563,,,1/8/2027,,920,A3,,2026-12-20,
 2026-12-20T12:20,2026-12-20 07:20,Lenox,,410,1 Bedroom,delisted,4236,,4236,,,12/8/2026,,779,A6,,2026-10-30,
 2026-12-20T12:20,2026-12-20 07:20,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Riverside,612,1 Bedroom,price_change,3545,3531,3497,,3545,Now,,792,,1 Month Free,2026-09-24,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Pacific,1502,1 Bedroom,price_change,3600,3586,3587,,3600,12/25/2026,,764,,1 Month Free,2026-10-22,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Pacific,1802,1 Bedroom,price_change,3615,3601,3602,,3615,Now,,764,,1 Month Free,2026-11-27,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Pacific,1507,1 Bedroom,price_change,3675,3661,3662,,3675,12/30/2026,,841,,,2026-12-19,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Riverside,1402,1 Bedroom,price_change,3755,3741,3707,,3755,Now,,818,,1 Month Free,2026-10-28,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Riverside,811,1 Bedroom,price_change,3755,3741,3707,,3755,2/8/2027,,834,,1 Month Free,2026-12-11,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Pacific,2008,1 Bedroom,price_change,3725,3711,3712,,3725,Now,,808,,1 Month Free,2026-09-24,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Riverside,1511,1 Bedroom,price_change,3785,3771,3737,,3785,Now,,834,,1 Month Free,2026-09-24,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Riverside,2111,1 Bedroom,price_change,3815,3801,3767,,3815,Now,,834,,1 Month Free,2026-12-11,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Pacific,806,1 Bedroom,price_change,3795,3781,3782,,3795,Now,,799,,1 Month Free,2026-10-23,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Riverside,3011,1 Bedroom,price_change,3860,3846,3812,,3860,Now,,834,,1 Month Free,2026-10-28,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Pacific,1907,1 Bedroom,price_change,3945,3931,3932,,3945,Now,,841,,1 Month Free,2026-09-24,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Aquablu,624,1 Bedroom,price_change,4099,4104,4056,,4099,Now,,812,,,2026-09-24,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Laguna,207,1 Bedroom,price_change,4249,4254,4191,,4249,1/23/2027,,776,,,2026-11-17,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Riverside,1604,1 Bedroom,price_change,4290,4276,4242,,4290,1/17/2027,,964,,1 Month Free,2026-12-16,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Laguna,505,1 Bedroom,price_change,4389,4394,4331,,4389,Now,,759,,,2026-12-18,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Laguna,1707,1 Bedroom,price_change,4419,4424,4361,,4419,12/31/2026,,776,,,2026-12-02,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Laguna,1402,1 Bedroom,price_change,4514,4519,4456,,4514,12/22/2026,,819,,,2026-10-15,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Laguna,1610,1 Bedroom,price_change,4574,4579,4516,,4574,Now,,838,,,2026-11-05,
+2026-12-20T19:20,2026-12-20 14:20,Newport Rentals,Waterside Square North,1906,1 Bedroom,delisted,3461,,3448,,3461,1/12/2027,,745,,1 Month Free,2026-11-19,
+2026-12-20T19:20,2026-12-20 14:20,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-20T19:20,2026-12-20 14:20,Liberty Harbor,333 Grand,1112,1 Bedroom,delisted,3570,,3570,,,Now,,743,,discounted,2026-10-22,
+2026-12-20T19:20,2026-12-20 14:20,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-20T19:20,2026-12-20 14:20,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-20T19:20,2026-12-20 14:20,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-20T19:20,2026-12-20 14:20,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-20T19:20,2026-12-20 14:20,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
