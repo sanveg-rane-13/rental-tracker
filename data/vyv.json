@@ -1,74 +1,99 @@
 {
   "property": "VYV",
-  "updated_at": "2026-12-06T00:07:48+00:00",
+  "updated_at": "2026-12-20T12:20:52+00:00",
   "units": {
-    "|N-1008": {
+    "|N-0709": {
       "building": "",
-      "unit": "N-1008",
+      "unit": "N-0709",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4144,
+      "base_rent": 4178,
       "base_rent_max": null,
-      "available": "2/11/2027",
-      "sqft": 879,
+      "available": "3/20/2027",
+      "sqft": 836,
       "special": null,
-      "floor_plan": "A24",
-      "first_seen": "2026-11-10",
+      "floor_plan": "A22",
+      "first_seen": "2026-12-20",
       "price_history": [
         {
-          "date": "2026-11-10",
-          "price": 3929
-        },
-        {
-          "date": "2026-11-11",
-          "price": 3979
-        },
-        {
-          "date": "2026-11-18",
-          "price": 4029
-        },
-        {
-          "date": "2026-11-20",
-          "price": 4104
-        },
-        {
-          "date": "2026-12-01",
-          "price": 4144
+          "date": "2026-12-20",
+          "price": 4178
         }
       ]
     },
-    "|N-1610": {
+    "|N-1204": {
       "building": "",
-      "unit": "N-1610",
+      "unit": "N-1204",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3883,
+      "base_rent": 3853,
       "base_rent_max": null,
-      "available": "12/21/2026",
+      "available": "3/7/2027",
       "sqft": 739,
       "special": null,
       "floor_plan": "A13",
-      "first_seen": "2026-11-06",
+      "first_seen": "2026-12-20",
       "price_history": [
         {
-          "date": "2026-11-06",
-          "price": 3668
-        },
+          "date": "2026-12-20",
+          "price": 3853
+        }
+      ]
+    },
+    "|N-1704": {
+      "building": "",
+      "unit": "N-1704",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3873,
+      "base_rent_max": null,
+      "available": "1/18/2027",
+      "sqft": 739,
+      "special": null,
+      "floor_plan": "A13",
+      "first_seen": "2026-12-20",
+      "price_history": [
         {
-          "date": "2026-11-11",
-          "price": 3718
-        },
+          "date": "2026-12-20",
+          "price": 3873
+        }
+      ]
+    },
+    "|N-1912": {
+      "building": "",
+      "unit": "N-1912",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3747,
+      "base_rent_max": null,
+      "available": "3/24/2027",
+      "sqft": 720,
+      "special": null,
+      "floor_plan": "A07",
+      "first_seen": "2026-12-20",
+      "price_history": [
         {
-          "date": "2026-11-18",
-          "price": 3768
-        },
+          "date": "2026-12-20",
+          "price": 3747
+        }
+      ]
+    },
+    "|N-2010": {
+      "building": "",
+      "unit": "N-2010",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 4018,
+      "base_rent_max": null,
+      "available": "2/27/2027",
+      "sqft": 739,
+      "special": null,
+      "floor_plan": "A13",
+      "first_seen": "2026-12-20",
+      "price_history": [
         {
-          "date": "2026-11-20",
-          "price": 3843
-        },
-        {
-          "date": "2026-12-01",
-          "price": 3883
+          "date": "2026-12-20",
+          "price": 4018
         }
       ]
     },
@@ -77,7 +102,7 @@
       "unit": "N-2712",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3847,
+      "base_rent": 3887,
       "base_rent_max": null,
       "available": "2/6/2027",
       "sqft": 720,
@@ -92,6 +117,67 @@
         {
           "date": "2026-12-03",
           "price": 3847
+        },
+        {
+          "date": "2026-12-20",
+          "price": 3887
+        }
+      ]
+    },
+    "|N-3310": {
+      "building": "",
+      "unit": "N-3310",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 4208,
+      "base_rent_max": null,
+      "available": "2/19/2027",
+      "sqft": 739,
+      "special": null,
+      "floor_plan": "A13",
+      "first_seen": "2026-12-20",
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 4208
+        }
+      ]
+    },
+    "|N-3506": {
+      "building": "",
+      "unit": "N-3506",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 4047,
+      "base_rent_max": null,
+      "available": "3/5/2027",
+      "sqft": 720,
+      "special": null,
+      "floor_plan": "A07",
+      "first_seen": "2026-12-20",
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 4047
+        }
+      ]
+    },
+    "|S-0262": {
+      "building": "",
+      "unit": "S-0262",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3964,
+      "base_rent_max": null,
+      "available": "3/17/2027",
+      "sqft": 790,
+      "special": null,
+      "floor_plan": "A20",
+      "first_seen": "2026-12-20",
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 3964
         }
       ]
     },
@@ -100,7 +186,7 @@
       "unit": "S-0355",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3728,
+      "base_rent": 3768,
       "base_rent_max": null,
       "available": "1/10/2027",
       "sqft": 722,
@@ -119,92 +205,67 @@
         {
           "date": "2026-12-01",
           "price": 3728
+        },
+        {
+          "date": "2026-12-20",
+          "price": 3768
         }
       ]
     },
-    "|S-1961": {
+    "|S-1555": {
       "building": "",
-      "unit": "S-1961",
+      "unit": "S-1555",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4000,
+      "base_rent": 3882,
       "base_rent_max": null,
-      "available": "Now",
-      "sqft": 734,
+      "available": "4/5/2027",
+      "sqft": 703,
       "special": null,
-      "floor_plan": "A11",
-      "first_seen": "2026-09-27",
+      "floor_plan": "A05",
+      "first_seen": "2026-12-20",
       "price_history": [
         {
-          "date": "2026-09-27",
-          "price": 3815
-        },
-        {
-          "date": "2026-10-05",
-          "price": 3835
-        },
-        {
-          "date": "2026-10-09",
-          "price": 3885
-        },
-        {
-          "date": "2026-10-25",
-          "price": 3835
-        },
-        {
-          "date": "2026-11-01",
-          "price": 3785
-        },
-        {
-          "date": "2026-11-11",
-          "price": 3835
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3885
-        },
-        {
-          "date": "2026-11-20",
-          "price": 3960
-        },
-        {
-          "date": "2026-12-01",
-          "price": 4000
+          "date": "2026-12-20",
+          "price": 3882
         }
       ]
     },
-    "|S-2161": {
+    "|S-1959": {
       "building": "",
-      "unit": "S-2161",
+      "unit": "S-1959",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4010,
+      "base_rent": 3980,
       "base_rent_max": null,
-      "available": "Now",
-      "sqft": 734,
+      "available": "4/2/2027",
+      "sqft": 759,
       "special": null,
-      "floor_plan": "A11",
-      "first_seen": "2026-11-12",
+      "floor_plan": "A15",
+      "first_seen": "2026-12-20",
       "price_history": [
         {
-          "date": "2026-11-12",
-          "price": 4016
-        },
+          "date": "2026-12-20",
+          "price": 3980
+        }
+      ]
+    },
+    "|S-2550": {
+      "building": "",
+      "unit": "S-2550",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3839,
+      "base_rent_max": null,
+      "available": "3/22/2027",
+      "sqft": 757,
+      "special": null,
+      "floor_plan": "A14",
+      "first_seen": "2026-12-20",
+      "price_history": [
         {
-          "date": "2026-11-13",
-          "price": 3845
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3895
-        },
-        {
-          "date": "2026-11-20",
-          "price": 3970
-        },
-        {
-          "date": "2026-12-01",
-          "price": 4010
+          "date": "2026-12-20",
+          "price": 3839
         }
       ]
     },
@@ -213,7 +274,7 @@
       "unit": "S-2652",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4193,
+      "base_rent": 4233,
       "base_rent_max": null,
       "available": "2/5/2027",
       "sqft": 708,
@@ -228,29 +289,10 @@
         {
           "date": "2026-12-02",
           "price": 4193
-        }
-      ]
-    },
-    "|S-2961": {
-      "building": "",
-      "unit": "S-2961",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 4050,
-      "base_rent_max": null,
-      "available": "1/25/2027",
-      "sqft": 734,
-      "special": null,
-      "floor_plan": "A11",
-      "first_seen": "2026-12-01",
-      "price_history": [
-        {
-          "date": "2026-12-01",
-          "price": 4010
         },
         {
-          "date": "2026-12-02",
-          "price": 4050
+          "date": "2026-12-20",
+          "price": 4233
         }
       ]
     },
@@ -259,7 +301,7 @@
       "unit": "S-3462",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 4965,
+      "base_rent": 5041,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 965,
@@ -298,6 +340,10 @@
         {
           "date": "2026-12-01",
           "price": 4965
+        },
+        {
+          "date": "2026-12-20",
+          "price": 5041
         }
       ]
     }

@@ -1,92 +1,13 @@
 {
   "property": "65 Bay Street",
-  "updated_at": "2026-12-07T00:15:46+00:00",
+  "updated_at": "2026-12-20T12:20:52+00:00",
   "units": {
-    "65 Bay Street|03-07": {
-      "building": "65 Bay Street",
-      "unit": "03-07",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 4650,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 1092,
-      "special": null,
-      "floor_plan": "1 BR 1 BA w/ Office Res 07: FL 3 - 6",
-      "first_seen": "2026-11-18",
-      "price_history": [
-        {
-          "date": "2026-11-18",
-          "price": 4906
-        },
-        {
-          "date": "2026-11-19",
-          "price": 4895
-        },
-        {
-          "date": "2026-11-20",
-          "price": 4899
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4903
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4899
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4903
-        },
-        {
-          "date": "2026-11-22",
-          "price": 4908
-        },
-        {
-          "date": "2026-11-23",
-          "price": 4913
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4918
-        },
-        {
-          "date": "2026-11-25",
-          "price": 4933
-        },
-        {
-          "date": "2026-11-26",
-          "price": 4948
-        },
-        {
-          "date": "2026-11-27",
-          "price": 4963
-        },
-        {
-          "date": "2026-11-27",
-          "price": 4975
-        },
-        {
-          "date": "2026-11-28",
-          "price": 4987
-        },
-        {
-          "date": "2026-12-04",
-          "price": 4991
-        },
-        {
-          "date": "2026-12-07",
-          "price": 4650
-        }
-      ]
-    },
     "65 Bay Street|08-01": {
       "building": "65 Bay Street",
       "unit": "08-01",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3758,
+      "base_rent": 3670,
       "base_rent_max": null,
       "available": "12/28/2026",
       "sqft": 685,
@@ -325,6 +246,10 @@
         {
           "date": "2026-11-27",
           "price": 3758
+        },
+        {
+          "date": "2026-12-20",
+          "price": 3670
         }
       ]
     },
@@ -333,7 +258,7 @@
       "unit": "18-09",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3798,
+      "base_rent": 3710,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 685,
@@ -572,6 +497,10 @@
         {
           "date": "2026-11-27",
           "price": 3798
+        },
+        {
+          "date": "2026-12-20",
+          "price": 3710
         }
       ]
     },
@@ -580,7 +509,7 @@
       "unit": "21-05",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3893,
+      "base_rent": 3782,
       "base_rent_max": null,
       "available": "1/30/2027",
       "sqft": 696,
@@ -599,6 +528,10 @@
         {
           "date": "2026-11-27",
           "price": 3893
+        },
+        {
+          "date": "2026-12-20",
+          "price": 3782
         }
       ]
     },
@@ -607,7 +540,7 @@
       "unit": "24-01",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3869,
+      "base_rent": 3776,
       "base_rent_max": null,
       "available": "2/7/2027",
       "sqft": 685,
@@ -662,6 +595,29 @@
         {
           "date": "2026-11-27",
           "price": 3869
+        },
+        {
+          "date": "2026-12-20",
+          "price": 3776
+        }
+      ]
+    },
+    "65 Bay Street|26-05": {
+      "building": "65 Bay Street",
+      "unit": "26-05",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3808,
+      "base_rent_max": null,
+      "available": "2/13/2027",
+      "sqft": 696,
+      "special": null,
+      "floor_plan": "1 BR 1 BA Res 05: FL 9 - 49",
+      "first_seen": "2026-12-20",
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 3808
         }
       ]
     },
@@ -670,7 +626,7 @@
       "unit": "31-01",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3762,
+      "base_rent": 3638,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 685,
@@ -889,89 +845,10 @@
         {
           "date": "2026-12-02",
           "price": 3762
-        }
-      ]
-    },
-    "65 Bay Street|36-08": {
-      "building": "65 Bay Street",
-      "unit": "36-08",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 4451,
-      "base_rent_max": null,
-      "available": "1/7/2027",
-      "sqft": 794,
-      "special": null,
-      "floor_plan": "1 BR 1 BA Res 02 & 08: FL 8 - 44",
-      "first_seen": "2026-11-07",
-      "price_history": [
-        {
-          "date": "2026-11-07",
-          "price": 4485
         },
         {
-          "date": "2026-11-08",
-          "price": 4478
-        },
-        {
-          "date": "2026-11-09",
-          "price": 4471
-        },
-        {
-          "date": "2026-11-10",
-          "price": 4463
-        },
-        {
-          "date": "2026-11-11",
-          "price": 4455
-        },
-        {
-          "date": "2026-11-18",
-          "price": 4412
-        },
-        {
-          "date": "2026-11-19",
-          "price": 4424
-        },
-        {
-          "date": "2026-11-20",
-          "price": 4418
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4411
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4418
-        },
-        {
-          "date": "2026-11-21",
-          "price": 4411
-        },
-        {
-          "date": "2026-11-22",
-          "price": 4404
-        },
-        {
-          "date": "2026-11-23",
-          "price": 4397
-        },
-        {
-          "date": "2026-11-24",
-          "price": 4390
-        },
-        {
-          "date": "2026-11-25",
-          "price": 4425
-        },
-        {
-          "date": "2026-11-26",
-          "price": 4438
-        },
-        {
-          "date": "2026-11-27",
-          "price": 4451
+          "date": "2026-12-20",
+          "price": 3638
         }
       ]
     },
@@ -980,7 +857,7 @@
       "unit": "44-01",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3939,
+      "base_rent": 3920,
       "base_rent_max": null,
       "available": "3/5/2027",
       "sqft": 685,
@@ -1039,6 +916,29 @@
         {
           "date": "2026-11-27",
           "price": 3939
+        },
+        {
+          "date": "2026-12-20",
+          "price": 3920
+        }
+      ]
+    },
+    "65 Bay Street|44-07": {
+      "building": "65 Bay Street",
+      "unit": "44-07",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 4491,
+      "base_rent_max": null,
+      "available": "Now",
+      "sqft": 797,
+      "special": null,
+      "floor_plan": "1 BR 1 BA w/ Office Res 03 & 07: FL 3 - 48",
+      "first_seen": "2026-12-20",
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 4491
         }
       ]
     }
