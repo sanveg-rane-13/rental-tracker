@@ -1,6 +1,6 @@
 {
   "property": "IronState Properties",
-  "updated_at": "2026-12-21T10:38:39+00:00",
+  "updated_at": "2026-12-21T21:04:40+00:00",
   "units": {
     "50 Columbus|4775278": {
       "building": "50 Columbus",
@@ -296,25 +296,6 @@
         {
           "date": "2026-12-18",
           "price": 3620
-        }
-      ]
-    },
-    "The Gotham|5059882": {
-      "building": "The Gotham",
-      "unit": "5059882",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3610,
-      "base_rent_max": null,
-      "available": null,
-      "sqft": 799,
-      "special": null,
-      "floor_plan": "5059882",
-      "first_seen": "2026-10-06",
-      "price_history": [
-        {
-          "date": "2026-10-06",
-          "price": 3610
         }
       ]
     }
