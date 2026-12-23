@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-22T19:21:08+00:00",
+  "updated_at": "2026-12-23T01:25:05+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -4866,6 +4866,25 @@
         }
       ]
     },
+    "Ellipse|1610": {
+      "building": "Ellipse",
+      "unit": "1610",
+      "beds": "1 Bedroom",
+      "rent": 4363,
+      "base_rent": 4305,
+      "base_rent_max": null,
+      "available": "1/27/2027",
+      "sqft": 759,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-23",
+      "price_history": [
+        {
+          "date": "2026-12-23",
+          "price": 4363
+        }
+      ]
+    },
     "Ellipse|210": {
       "building": "Ellipse",
       "unit": "210",
@@ -7749,6 +7768,25 @@
         }
       ]
     },
+    "Parkside East|3008": {
+      "building": "Parkside East",
+      "unit": "3008",
+      "beds": "1 Bedroom",
+      "rent": 3363,
+      "base_rent": 3350,
+      "base_rent_max": null,
+      "available": "Now",
+      "sqft": 765,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-23",
+      "price_history": [
+        {
+          "date": "2026-12-23",
+          "price": 3363
+        }
+      ]
+    },
     "Parkside East|3401": {
       "building": "Parkside East",
       "unit": "3401",
@@ -9031,73 +9069,6 @@
         {
           "date": "2026-12-22",
           "price": 3578
-        }
-      ]
-    },
-    "Riverside|811": {
-      "building": "Riverside",
-      "unit": "811",
-      "beds": "1 Bedroom",
-      "rent": 3788,
-      "base_rent": 3740,
-      "base_rent_max": null,
-      "available": "2/8/2027",
-      "sqft": 834,
-      "special": "1 Month Free",
-      "floor_plan": null,
-      "first_seen": "2026-12-11",
-      "price_history": [
-        {
-          "date": "2026-12-11",
-          "price": 3752
-        },
-        {
-          "date": "2026-12-11",
-          "price": 3756
-        },
-        {
-          "date": "2026-12-12",
-          "price": 3754
-        },
-        {
-          "date": "2026-12-13",
-          "price": 3767
-        },
-        {
-          "date": "2026-12-14",
-          "price": 3778
-        },
-        {
-          "date": "2026-12-16",
-          "price": 3791
-        },
-        {
-          "date": "2026-12-16",
-          "price": 3715
-        },
-        {
-          "date": "2026-12-17",
-          "price": 3716
-        },
-        {
-          "date": "2026-12-18",
-          "price": 3725
-        },
-        {
-          "date": "2026-12-19",
-          "price": 3741
-        },
-        {
-          "date": "2026-12-20",
-          "price": 3755
-        },
-        {
-          "date": "2026-12-21",
-          "price": 3771
-        },
-        {
-          "date": "2026-12-22",
-          "price": 3788
         }
       ]
     },
