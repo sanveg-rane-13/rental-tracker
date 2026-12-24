@@ -1,13 +1,13 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-24T10:25:54+00:00",
+  "updated_at": "2026-12-24T18:45:23+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
       "unit": "624",
       "beds": "1 Bedroom",
-      "rent": 4101,
-      "base_rent": 4058,
+      "rent": 4099,
+      "base_rent": 4056,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 812,
@@ -370,6 +370,10 @@
         {
           "date": "2026-12-23",
           "price": 4101
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4099
         }
       ]
     },
@@ -377,8 +381,8 @@
       "building": "Atlantic",
       "unit": "104",
       "beds": "1 Bedroom",
-      "rent": 3984,
-      "base_rent": 3936,
+      "rent": 4013,
+      "base_rent": 3965,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 854,
@@ -629,6 +633,10 @@
         {
           "date": "2026-12-23",
           "price": 3984
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4013
         }
       ]
     },
@@ -636,8 +644,8 @@
       "building": "Atlantic",
       "unit": "112",
       "beds": "1 Bedroom",
-      "rent": 4069,
-      "base_rent": 4021,
+      "rent": 4098,
+      "base_rent": 4050,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 796,
@@ -780,6 +788,10 @@
         {
           "date": "2026-12-23",
           "price": 4069
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4098
         }
       ]
     },
@@ -787,8 +799,8 @@
       "building": "Atlantic",
       "unit": "2210",
       "beds": "1 Bedroom",
-      "rent": 3839,
-      "base_rent": 3791,
+      "rent": 3868,
+      "base_rent": 3820,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 899,
@@ -967,6 +979,10 @@
         {
           "date": "2026-12-23",
           "price": 3839
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3868
         }
       ]
     },
@@ -974,8 +990,8 @@
       "building": "Atlantic",
       "unit": "3008",
       "beds": "1 Bedroom",
-      "rent": 3874,
-      "base_rent": 3826,
+      "rent": 3903,
+      "base_rent": 3855,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 758,
@@ -1234,6 +1250,10 @@
         {
           "date": "2026-12-23",
           "price": 3874
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3903
         }
       ]
     },
@@ -1241,8 +1261,8 @@
       "building": "Atlantic",
       "unit": "3010",
       "beds": "1 Bedroom",
-      "rent": 3879,
-      "base_rent": 3831,
+      "rent": 3908,
+      "base_rent": 3860,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 899,
@@ -1501,6 +1521,10 @@
         {
           "date": "2026-12-23",
           "price": 3879
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3908
         }
       ]
     },
@@ -1508,8 +1532,8 @@
       "building": "Atlantic",
       "unit": "3610",
       "beds": "1 Bedroom",
-      "rent": 3909,
-      "base_rent": 3861,
+      "rent": 3938,
+      "base_rent": 3890,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 899,
@@ -1832,6 +1856,10 @@
         {
           "date": "2026-12-23",
           "price": 3909
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3938
         }
       ]
     },
@@ -1839,8 +1867,8 @@
       "building": "Atlantic",
       "unit": "912",
       "beds": "1 Bedroom",
-      "rent": 4034,
-      "base_rent": 3986,
+      "rent": 4063,
+      "base_rent": 4015,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 796,
@@ -1867,6 +1895,10 @@
         {
           "date": "2026-12-23",
           "price": 4034
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4063
         }
       ]
     },
@@ -1874,8 +1906,8 @@
       "building": "Beach",
       "unit": "1023",
       "beds": "1 Bedroom",
-      "rent": 4601,
-      "base_rent": 4543,
+      "rent": 4599,
+      "base_rent": 4541,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 730,
@@ -2150,6 +2182,10 @@
         {
           "date": "2026-12-23",
           "price": 4601
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4599
         }
       ]
     },
@@ -2157,8 +2193,8 @@
       "building": "Beach",
       "unit": "1219",
       "beds": "1 Bedroom",
-      "rent": 4446,
-      "base_rent": 4388,
+      "rent": 4444,
+      "base_rent": 4386,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 711,
@@ -2281,6 +2317,10 @@
         {
           "date": "2026-12-23",
           "price": 4446
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4444
         }
       ]
     },
@@ -2288,8 +2328,8 @@
       "building": "Beach",
       "unit": "1722",
       "beds": "1 Bedroom",
-      "rent": 4656,
-      "base_rent": 4598,
+      "rent": 4654,
+      "base_rent": 4596,
       "base_rent_max": null,
       "available": "2/6/2027",
       "sqft": 723,
@@ -2348,6 +2388,10 @@
         {
           "date": "2026-12-23",
           "price": 4656
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4654
         }
       ]
     },
@@ -2355,8 +2399,8 @@
       "building": "Beach",
       "unit": "209",
       "beds": "1 Bedroom",
-      "rent": 4286,
-      "base_rent": 4228,
+      "rent": 4284,
+      "base_rent": 4226,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 713,
@@ -2703,6 +2747,10 @@
         {
           "date": "2026-12-23",
           "price": 4286
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4284
         }
       ]
     },
@@ -2710,8 +2758,8 @@
       "building": "Beach",
       "unit": "322",
       "beds": "1 Bedroom",
-      "rent": 4526,
-      "base_rent": 4468,
+      "rent": 4524,
+      "base_rent": 4466,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 723,
@@ -3078,6 +3126,10 @@
         {
           "date": "2026-12-23",
           "price": 4526
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4524
         }
       ]
     },
@@ -3085,8 +3137,8 @@
       "building": "Bisby",
       "unit": "1509",
       "beds": "1 Bedroom",
-      "rent": 4621,
-      "base_rent": 4563,
+      "rent": 4619,
+      "base_rent": 4561,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 827,
@@ -3241,6 +3293,10 @@
         {
           "date": "2026-12-23",
           "price": 4621
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4619
         }
       ]
     },
@@ -3248,8 +3304,8 @@
       "building": "Bisby",
       "unit": "2306",
       "beds": "1 Bedroom",
-      "rent": 4476,
-      "base_rent": 4418,
+      "rent": 4474,
+      "base_rent": 4416,
       "base_rent_max": null,
       "available": "12/28/2026",
       "sqft": 795,
@@ -3268,6 +3324,10 @@
         {
           "date": "2026-12-23",
           "price": 4476
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4474
         }
       ]
     },
@@ -3275,8 +3335,8 @@
       "building": "Bisby",
       "unit": "405",
       "beds": "1 Bedroom",
-      "rent": 4396,
-      "base_rent": 4338,
+      "rent": 4394,
+      "base_rent": 4336,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 773,
@@ -3447,6 +3507,10 @@
         {
           "date": "2026-12-23",
           "price": 4396
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4394
         }
       ]
     },
@@ -3454,8 +3518,8 @@
       "building": "Bisby",
       "unit": "407",
       "beds": "1 Bedroom",
-      "rent": 4446,
-      "base_rent": 4388,
+      "rent": 4444,
+      "base_rent": 4386,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 780,
@@ -3818,6 +3882,10 @@
         {
           "date": "2026-12-23",
           "price": 4446
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4444
         }
       ]
     },
@@ -3825,8 +3893,8 @@
       "building": "Bisby",
       "unit": "907",
       "beds": "1 Bedroom",
-      "rent": 4446,
-      "base_rent": 4388,
+      "rent": 4444,
+      "base_rent": 4386,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 780,
@@ -3945,6 +4013,10 @@
         {
           "date": "2026-12-23",
           "price": 4446
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4444
         }
       ]
     },
@@ -3952,8 +4024,8 @@
       "building": "East Hampton",
       "unit": "1011",
       "beds": "1 Bedroom",
-      "rent": 3649,
-      "base_rent": 3601,
+      "rent": 3678,
+      "base_rent": 3630,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 743,
@@ -4244,6 +4316,10 @@
         {
           "date": "2026-12-23",
           "price": 3649
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3678
         }
       ]
     },
@@ -4251,8 +4327,8 @@
       "building": "East Hampton",
       "unit": "1611",
       "beds": "1 Bedroom",
-      "rent": 3609,
-      "base_rent": 3561,
+      "rent": 3638,
+      "base_rent": 3590,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 743,
@@ -4267,6 +4343,10 @@
         {
           "date": "2026-12-23",
           "price": 3609
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3638
         }
       ]
     },
@@ -4274,8 +4354,8 @@
       "building": "East Hampton",
       "unit": "1908",
       "beds": "1 Bedroom",
-      "rent": 3974,
-      "base_rent": 3926,
+      "rent": 4003,
+      "base_rent": 3955,
       "base_rent_max": null,
       "available": "2/28/2027",
       "sqft": 832,
@@ -4306,6 +4386,10 @@
         {
           "date": "2026-12-23",
           "price": 3974
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4003
         }
       ]
     },
@@ -4313,8 +4397,8 @@
       "building": "East Hampton",
       "unit": "301",
       "beds": "1 Bedroom",
-      "rent": 3834,
-      "base_rent": 3786,
+      "rent": 3863,
+      "base_rent": 3815,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 862,
@@ -4597,6 +4681,10 @@
         {
           "date": "2026-12-23",
           "price": 3834
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3863
         }
       ]
     },
@@ -4604,8 +4692,8 @@
       "building": "East Hampton",
       "unit": "615",
       "beds": "1 Bedroom",
-      "rent": 3824,
-      "base_rent": 3776,
+      "rent": 3853,
+      "base_rent": 3805,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 828,
@@ -4928,6 +5016,10 @@
         {
           "date": "2026-12-23",
           "price": 3824
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3853
         }
       ]
     },
@@ -4935,8 +5027,8 @@
       "building": "East Hampton",
       "unit": "706",
       "beds": "1 Bedroom",
-      "rent": 4204,
-      "base_rent": 4156,
+      "rent": 4233,
+      "base_rent": 4185,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 862,
@@ -4959,6 +5051,10 @@
         {
           "date": "2026-12-23",
           "price": 4204
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4233
         }
       ]
     },
@@ -4966,8 +5062,8 @@
       "building": "Ellipse",
       "unit": "1610",
       "beds": "1 Bedroom",
-      "rent": 4366,
-      "base_rent": 4308,
+      "rent": 4364,
+      "base_rent": 4306,
       "base_rent_max": null,
       "available": "1/27/2027",
       "sqft": 759,
@@ -4982,6 +5078,29 @@
         {
           "date": "2026-12-23",
           "price": 4366
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4364
+        }
+      ]
+    },
+    "Ellipse|1901": {
+      "building": "Ellipse",
+      "unit": "1901",
+      "beds": "1 Bedroom",
+      "rent": 4393,
+      "base_rent": 4335,
+      "base_rent_max": null,
+      "available": "2/28/2027",
+      "sqft": 825,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-24",
+      "price_history": [
+        {
+          "date": "2026-12-24",
+          "price": 4393
         }
       ]
     },
@@ -4989,8 +5108,8 @@
       "building": "Ellipse",
       "unit": "210",
       "beds": "1 Bedroom",
-      "rent": 4201,
-      "base_rent": 4143,
+      "rent": 4199,
+      "base_rent": 4141,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 802,
@@ -5233,6 +5352,10 @@
         {
           "date": "2026-12-23",
           "price": 4201
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4199
         }
       ]
     },
@@ -5240,8 +5363,8 @@
       "building": "Ellipse",
       "unit": "2202",
       "beds": "1 Bedroom",
-      "rent": 4361,
-      "base_rent": 4303,
+      "rent": 4359,
+      "base_rent": 4301,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 753,
@@ -5604,6 +5727,10 @@
         {
           "date": "2026-12-23",
           "price": 4361
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4359
         }
       ]
     },
@@ -5611,8 +5738,8 @@
       "building": "Ellipse",
       "unit": "2306",
       "beds": "1 Bedroom",
-      "rent": 4301,
-      "base_rent": 4243,
+      "rent": 4299,
+      "base_rent": 4241,
       "base_rent_max": null,
       "available": "1/8/2027",
       "sqft": 742,
@@ -5779,6 +5906,10 @@
         {
           "date": "2026-12-23",
           "price": 4301
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4299
         }
       ]
     },
@@ -5786,8 +5917,8 @@
       "building": "Ellipse",
       "unit": "2601",
       "beds": "1 Bedroom",
-      "rent": 4431,
-      "base_rent": 4373,
+      "rent": 4429,
+      "base_rent": 4371,
       "base_rent_max": null,
       "available": "1/31/2027",
       "sqft": 825,
@@ -5818,6 +5949,10 @@
         {
           "date": "2026-12-23",
           "price": 4431
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4429
         }
       ]
     },
@@ -5825,8 +5960,8 @@
       "building": "Ellipse",
       "unit": "2702",
       "beds": "1 Bedroom",
-      "rent": 4386,
-      "base_rent": 4328,
+      "rent": 4384,
+      "base_rent": 4326,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 753,
@@ -5837,6 +5972,10 @@
         {
           "date": "2026-12-23",
           "price": 4386
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4384
         }
       ]
     },
@@ -5844,8 +5983,8 @@
       "building": "Ellipse",
       "unit": "3703",
       "beds": "1 Bedroom",
-      "rent": 4686,
-      "base_rent": 4628,
+      "rent": 4684,
+      "base_rent": 4626,
       "base_rent_max": null,
       "available": "12/25/2026",
       "sqft": 813,
@@ -5860,6 +5999,10 @@
         {
           "date": "2026-12-23",
           "price": 4686
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4684
         }
       ]
     },
@@ -5867,8 +6010,8 @@
       "building": "Ellipse",
       "unit": "3802",
       "beds": "1 Bedroom",
-      "rent": 4441,
-      "base_rent": 4383,
+      "rent": 4439,
+      "base_rent": 4381,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 757,
@@ -5935,6 +6078,10 @@
         {
           "date": "2026-12-23",
           "price": 4441
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4439
         }
       ]
     },
@@ -5942,8 +6089,8 @@
       "building": "Ellipse",
       "unit": "602",
       "beds": "1 Bedroom",
-      "rent": 4261,
-      "base_rent": 4203,
+      "rent": 4259,
+      "base_rent": 4201,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 755,
@@ -6214,6 +6361,10 @@
         {
           "date": "2026-12-23",
           "price": 4261
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4259
         }
       ]
     },
@@ -6221,8 +6372,8 @@
       "building": "Laguna",
       "unit": "1402",
       "beds": "1 Bedroom",
-      "rent": 4516,
-      "base_rent": 4458,
+      "rent": 4514,
+      "base_rent": 4456,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 819,
@@ -6509,6 +6660,10 @@
         {
           "date": "2026-12-23",
           "price": 4516
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4514
         }
       ]
     },
@@ -6516,8 +6671,8 @@
       "building": "Laguna",
       "unit": "1610",
       "beds": "1 Bedroom",
-      "rent": 4576,
-      "base_rent": 4518,
+      "rent": 4574,
+      "base_rent": 4516,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 838,
@@ -6724,6 +6879,10 @@
         {
           "date": "2026-12-23",
           "price": 4576
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4574
         }
       ]
     },
@@ -6731,8 +6890,8 @@
       "building": "Laguna",
       "unit": "1707",
       "beds": "1 Bedroom",
-      "rent": 4421,
-      "base_rent": 4363,
+      "rent": 4419,
+      "base_rent": 4361,
       "base_rent_max": null,
       "available": "12/31/2026",
       "sqft": 776,
@@ -6831,6 +6990,10 @@
         {
           "date": "2026-12-23",
           "price": 4421
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4419
         }
       ]
     },
@@ -6838,8 +7001,8 @@
       "building": "Laguna",
       "unit": "207",
       "beds": "1 Bedroom",
-      "rent": 4251,
-      "base_rent": 4193,
+      "rent": 4249,
+      "base_rent": 4191,
       "base_rent_max": null,
       "available": "1/23/2027",
       "sqft": 776,
@@ -6990,6 +7153,10 @@
         {
           "date": "2026-12-23",
           "price": 4251
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4249
         }
       ]
     },
@@ -6997,8 +7164,8 @@
       "building": "Laguna",
       "unit": "505",
       "beds": "1 Bedroom",
-      "rent": 4391,
-      "base_rent": 4333,
+      "rent": 4389,
+      "base_rent": 4331,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 759,
@@ -7033,6 +7200,10 @@
         {
           "date": "2026-12-23",
           "price": 4391
+        },
+        {
+          "date": "2026-12-24",
+          "price": 4389
         }
       ]
     },
@@ -7040,8 +7211,8 @@
       "building": "Pacific",
       "unit": "1507",
       "beds": "1 Bedroom",
-      "rent": 3739,
-      "base_rent": 3726,
+      "rent": 3768,
+      "base_rent": 3755,
       "base_rent_max": null,
       "available": "12/30/2026",
       "sqft": 841,
@@ -7068,29 +7239,10 @@
         {
           "date": "2026-12-23",
           "price": 3739
-        }
-      ]
-    },
-    "Pacific|1701": {
-      "building": "Pacific",
-      "unit": "1701",
-      "beds": "1 Bedroom",
-      "rent": 3624,
-      "base_rent": 3611,
-      "base_rent_max": null,
-      "available": "1/17/2027",
-      "sqft": 821,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-12-22",
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 3592
         },
         {
-          "date": "2026-12-23",
-          "price": 3624
+          "date": "2026-12-24",
+          "price": 3768
         }
       ]
     },
@@ -7098,8 +7250,8 @@
       "building": "Pacific",
       "unit": "2008",
       "beds": "1 Bedroom",
-      "rent": 3789,
-      "base_rent": 3776,
+      "rent": 3818,
+      "base_rent": 3805,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 808,
@@ -7446,6 +7598,10 @@
         {
           "date": "2026-12-23",
           "price": 3789
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3818
         }
       ]
     },
@@ -7453,8 +7609,8 @@
       "building": "Parkside East",
       "unit": "3008",
       "beds": "1 Bedroom",
-      "rent": 3387,
-      "base_rent": 3374,
+      "rent": 3394,
+      "base_rent": 3381,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 765,
@@ -7469,6 +7625,10 @@
         {
           "date": "2026-12-23",
           "price": 3387
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3394
         }
       ]
     },
@@ -7476,8 +7636,8 @@
       "building": "Parkside East",
       "unit": "3401",
       "beds": "1 Bedroom",
-      "rent": 3417,
-      "base_rent": 3404,
+      "rent": 3424,
+      "base_rent": 3411,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 771,
@@ -7492,6 +7652,10 @@
         {
           "date": "2026-12-23",
           "price": 3417
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3424
         }
       ]
     },
@@ -7499,8 +7663,8 @@
       "building": "Parkside West",
       "unit": "1907",
       "beds": "1 Bedroom",
-      "rent": 3442,
-      "base_rent": 3429,
+      "rent": 3449,
+      "base_rent": 3436,
       "base_rent_max": null,
       "available": "2/16/2027",
       "sqft": 766,
@@ -7515,6 +7679,10 @@
         {
           "date": "2026-12-23",
           "price": 3442
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3449
         }
       ]
     },
@@ -7522,8 +7690,8 @@
       "building": "Riverside",
       "unit": "1402",
       "beds": "1 Bedroom",
-      "rent": 3769,
-      "base_rent": 3721,
+      "rent": 3798,
+      "base_rent": 3750,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 818,
@@ -7750,6 +7918,10 @@
         {
           "date": "2026-12-23",
           "price": 3769
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3798
         }
       ]
     },
@@ -7757,8 +7929,8 @@
       "building": "Riverside",
       "unit": "1511",
       "beds": "1 Bedroom",
-      "rent": 3799,
-      "base_rent": 3751,
+      "rent": 3828,
+      "base_rent": 3780,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 834,
@@ -8109,6 +8281,10 @@
         {
           "date": "2026-12-23",
           "price": 3799
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3828
         }
       ]
     },
@@ -8116,8 +8292,8 @@
       "building": "Riverside",
       "unit": "3011",
       "beds": "1 Bedroom",
-      "rent": 3874,
-      "base_rent": 3826,
+      "rent": 3903,
+      "base_rent": 3855,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 834,
@@ -8348,6 +8524,10 @@
         {
           "date": "2026-12-23",
           "price": 3874
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3903
         }
       ]
     },
@@ -8355,8 +8535,8 @@
       "building": "Riverside",
       "unit": "612",
       "beds": "1 Bedroom",
-      "rent": 3559,
-      "base_rent": 3511,
+      "rent": 3588,
+      "base_rent": 3540,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 792,
@@ -8711,6 +8891,10 @@
         {
           "date": "2026-12-23",
           "price": 3559
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3588
         }
       ]
     },
@@ -8718,8 +8902,8 @@
       "building": "Southampton",
       "unit": "1404",
       "beds": "1 Bedroom",
-      "rent": 3829,
-      "base_rent": 3781,
+      "rent": 3858,
+      "base_rent": 3810,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 851,
@@ -8730,6 +8914,10 @@
         {
           "date": "2026-12-23",
           "price": 3829
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3858
         }
       ]
     },
@@ -8737,8 +8925,8 @@
       "building": "Southampton",
       "unit": "1408",
       "beds": "1 Bedroom",
-      "rent": 3769,
-      "base_rent": 3721,
+      "rent": 3798,
+      "base_rent": 3750,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 765,
@@ -8769,6 +8957,10 @@
         {
           "date": "2026-12-23",
           "price": 3769
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3798
         }
       ]
     },
@@ -8776,8 +8968,8 @@
       "building": "Southampton",
       "unit": "208",
       "beds": "1 Bedroom",
-      "rent": 3664,
-      "base_rent": 3616,
+      "rent": 3693,
+      "base_rent": 3645,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 765,
@@ -8904,6 +9096,10 @@
         {
           "date": "2026-12-23",
           "price": 3664
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3693
         }
       ]
     },
@@ -8911,8 +9107,8 @@
       "building": "Southampton",
       "unit": "2608",
       "beds": "1 Bedroom",
-      "rent": 3829,
-      "base_rent": 3781,
+      "rent": 3858,
+      "base_rent": 3810,
       "base_rent_max": null,
       "available": "1/6/2027",
       "sqft": 765,
@@ -9035,6 +9231,10 @@
         {
           "date": "2026-12-23",
           "price": 3829
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3858
         }
       ]
     },
@@ -9042,8 +9242,8 @@
       "building": "Southampton",
       "unit": "2712",
       "beds": "1 Bedroom",
-      "rent": 3844,
-      "base_rent": 3796,
+      "rent": 3873,
+      "base_rent": 3825,
       "base_rent_max": null,
       "available": "1/12/2027",
       "sqft": 798,
@@ -9170,6 +9370,10 @@
         {
           "date": "2026-12-23",
           "price": 3844
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3873
         }
       ]
     },
@@ -9177,8 +9381,8 @@
       "building": "Southampton",
       "unit": "3308",
       "beds": "1 Bedroom",
-      "rent": 3799,
-      "base_rent": 3751,
+      "rent": 3828,
+      "base_rent": 3780,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 765,
@@ -9461,6 +9665,10 @@
         {
           "date": "2026-12-23",
           "price": 3799
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3828
         }
       ]
     },
@@ -9468,8 +9676,8 @@
       "building": "Southampton",
       "unit": "808",
       "beds": "1 Bedroom",
-      "rent": 3854,
-      "base_rent": 3806,
+      "rent": 3883,
+      "base_rent": 3835,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 765,
@@ -9820,6 +10028,10 @@
         {
           "date": "2026-12-23",
           "price": 3854
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3883
         }
       ]
     },
@@ -9827,8 +10039,8 @@
       "building": "Waterside Square North",
       "unit": "1006",
       "beds": "1 Bedroom",
-      "rent": 3512,
-      "base_rent": 3499,
+      "rent": 3519,
+      "base_rent": 3506,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 745,
@@ -10147,6 +10359,10 @@
         {
           "date": "2026-12-23",
           "price": 3512
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3519
         }
       ]
     },
@@ -10154,8 +10370,8 @@
       "building": "Waterside Square North",
       "unit": "1210",
       "beds": "1 Bedroom",
-      "rent": 3587,
-      "base_rent": 3574,
+      "rent": 3594,
+      "base_rent": 3581,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 696,
@@ -10294,6 +10510,10 @@
         {
           "date": "2026-12-23",
           "price": 3587
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3594
         }
       ]
     },
@@ -10301,8 +10521,8 @@
       "building": "Waterside Square North",
       "unit": "1805",
       "beds": "1 Bedroom",
-      "rent": 3467,
-      "base_rent": 3454,
+      "rent": 3474,
+      "base_rent": 3461,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 684,
@@ -10457,6 +10677,10 @@
         {
           "date": "2026-12-23",
           "price": 3467
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3474
         }
       ]
     },
@@ -10464,8 +10688,8 @@
       "building": "Waterside Square North",
       "unit": "407",
       "beds": "1 Bedroom",
-      "rent": 3572,
-      "base_rent": 3559,
+      "rent": 3579,
+      "base_rent": 3566,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 738,
@@ -10816,6 +11040,10 @@
         {
           "date": "2026-12-23",
           "price": 3572
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3579
         }
       ]
     },
@@ -10823,8 +11051,8 @@
       "building": "Waterside Square North",
       "unit": "514",
       "beds": "1 Bedroom",
-      "rent": 3392,
-      "base_rent": 3379,
+      "rent": 3399,
+      "base_rent": 3386,
       "base_rent_max": null,
       "available": "12/28/2026",
       "sqft": 752,
@@ -10895,6 +11123,10 @@
         {
           "date": "2026-12-23",
           "price": 3392
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3399
         }
       ]
     },
@@ -10902,8 +11134,8 @@
       "building": "Waterside Square North",
       "unit": "707",
       "beds": "1 Bedroom",
-      "rent": 3302,
-      "base_rent": 3289,
+      "rent": 3309,
+      "base_rent": 3296,
       "base_rent_max": null,
       "available": "12/25/2026",
       "sqft": 738,
@@ -10922,6 +11154,10 @@
         {
           "date": "2026-12-23",
           "price": 3302
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3309
         }
       ]
     },
@@ -10929,8 +11165,8 @@
       "building": "Waterside Square South",
       "unit": "1205",
       "beds": "1 Bedroom",
-      "rent": 3417,
-      "base_rent": 3404,
+      "rent": 3424,
+      "base_rent": 3411,
       "base_rent_max": null,
       "available": "2/11/2027",
       "sqft": 684,
@@ -11001,6 +11237,10 @@
         {
           "date": "2026-12-23",
           "price": 3417
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3424
         }
       ]
     },
@@ -11008,8 +11248,8 @@
       "building": "Waterside Square South",
       "unit": "1807",
       "beds": "1 Bedroom",
-      "rent": 3452,
-      "base_rent": 3439,
+      "rent": 3459,
+      "base_rent": 3446,
       "base_rent_max": null,
       "available": "2/1/2027",
       "sqft": 738,
@@ -11024,6 +11264,10 @@
         {
           "date": "2026-12-23",
           "price": 3452
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3459
         }
       ]
     },
@@ -11031,8 +11275,8 @@
       "building": "Waterside Square South",
       "unit": "2216",
       "beds": "1 Bedroom",
-      "rent": 3462,
-      "base_rent": 3449,
+      "rent": 3469,
+      "base_rent": 3456,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 711,
@@ -11103,6 +11347,10 @@
         {
           "date": "2026-12-23",
           "price": 3462
+        },
+        {
+          "date": "2026-12-24",
+          "price": 3469
         }
       ]
     }
