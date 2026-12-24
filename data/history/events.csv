@@ -14024,3 +14024,17 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-23T19:00,2026-12-23 14:00,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-23T19:00,2026-12-23 14:00,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-23T19:00,2026-12-23 14:00,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-24T01:29,2026-12-23 20:29,Newport Rentals,Pacific,1502,1 Bedroom,delisted,3664,,3651,,3664,12/25/2026,,764,,1 Month Free,2026-10-22,
+2026-12-24T01:29,2026-12-23 20:29,Newport Rentals,Riverside,2111,1 Bedroom,delisted,3829,,3781,,3829,Now,,834,,1 Month Free,2026-12-11,
+2026-12-24T01:29,2026-12-23 20:29,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-24T01:29,2026-12-23 20:29,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-24T01:29,2026-12-23 20:29,Avalon Cove,Avalon Cove,2219,1 Bedroom,available_change,3575,,3575,,,12/25/2026,12/24/2026,693,A2,10-month lease,2026-09-24,
+2026-12-24T01:29,2026-12-23 20:29,Avalon Cove,Avalon Cove,3151,1 Bedroom,price_change,3510,3565,3510,,,12/25/2026,,778,A5,10-month lease,2026-11-16,
+2026-12-24T01:29,2026-12-23 20:29,Avalon Cove,Avalon Cove,3151,1 Bedroom,available_change,3510,,3510,,,12/25/2026,12/30/2026,778,A5,10-month lease,2026-11-16,
+2026-12-24T01:29,2026-12-23 20:29,Avalon Cove,Avalon Cove,2128,1 Bedroom,available_change,3675,,3675,,,12/25/2026,12/24/2026,817,A8,10-month lease,2026-11-18,
+2026-12-24T01:29,2026-12-23 20:29,Avalon Cove,Avalon Cove,5239,1 Bedroom,available_change,3780,,3780,,,12/25/2026,12/24/2026,832,A11,10-month lease,2026-10-04,
+2026-12-24T01:29,2026-12-23 20:29,Avalon Cove,Avalon Cove,5539,1 Bedroom,available_change,4365,,4365,,,12/25/2026,12/24/2026,1351,A14LP,10-month lease,2026-10-02,
+2026-12-24T01:29,2026-12-23 20:29,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-24T01:29,2026-12-23 20:29,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-24T01:29,2026-12-23 20:29,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-24T01:29,2026-12-23 20:29,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
