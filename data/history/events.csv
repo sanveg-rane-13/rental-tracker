@@ -14134,3 +14134,16 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-25T01:21,2026-12-24 20:21,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-25T01:21,2026-12-24 20:21,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-25T01:21,2026-12-24 20:21,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-25T10:36,2026-12-25 05:36,Newport Rentals,Waterside Square North,707,1 Bedroom,available_change,3309,,3296,,3309,Now,12/25/2026,738,,,2026-12-21,
+2026-12-25T10:36,2026-12-25 05:36,Newport Rentals,Ellipse,3703,1 Bedroom,available_change,4684,,4626,,4684,Now,12/25/2026,813,,,2026-12-22,
+2026-12-25T10:36,2026-12-25 05:36,BLVD Collection,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/blvd-401
+2026-12-25T10:36,2026-12-25 05:36,65 Bay Street,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/65-bay-street
+2026-12-25T10:36,2026-12-25 05:36,Avalon Cove,Avalon Cove,3245,1 Bedroom,price_change,3630,3635,3630,,,3/11/2027,,752,A3,15-month lease,2026-12-24,
+2026-12-25T10:36,2026-12-25 05:36,Avalon Cove,Avalon Cove,3238,1 Bedroom,price_change,3885,3890,3885,,,1/5/2027,,790,A6,15-month lease,2026-10-28,
+2026-12-25T10:36,2026-12-25 05:36,Avalon Cove,Avalon Cove,6132,1 Bedroom,price_change,3705,3710,3705,,,1/7/2027,,817,A8,15-month lease,2026-09-26,
+2026-12-25T10:36,2026-12-25 05:36,Avalon Cove,Avalon Cove,2121,1 Bedroom,price_change,3630,3635,3630,,,12/29/2026,,818,A10,15-month lease,2026-10-20,
+2026-12-25T10:36,2026-12-25 05:36,Avalon Cove,Avalon Cove,5235,1 Bedroom,price_change,3750,3755,3750,,,1/8/2027,,818,A9,15-month lease,2026-10-20,
+2026-12-25T10:36,2026-12-25 05:36,Equity Apartments,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/hudson-point
+2026-12-25T10:36,2026-12-25 05:36,VYV,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/vyv--2
+2026-12-25T10:36,2026-12-25 05:36,Lenox,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/lenox
+2026-12-25T10:36,2026-12-25 05:36,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/235-grand--1
