@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-26T17:40:58+00:00",
+  "updated_at": "2026-12-26T21:51:51+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -7512,53 +7512,6 @@
         {
           "date": "2026-12-26",
           "price": 4380
-        }
-      ]
-    },
-    "Pacific|1507": {
-      "building": "Pacific",
-      "unit": "1507",
-      "beds": "1 Bedroom",
-      "rent": 3782,
-      "base_rent": 3769,
-      "base_rent_max": null,
-      "available": "12/30/2026",
-      "sqft": 841,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-12-19",
-      "price_history": [
-        {
-          "date": "2026-12-19",
-          "price": 3661
-        },
-        {
-          "date": "2026-12-20",
-          "price": 3675
-        },
-        {
-          "date": "2026-12-21",
-          "price": 3691
-        },
-        {
-          "date": "2026-12-22",
-          "price": 3708
-        },
-        {
-          "date": "2026-12-23",
-          "price": 3739
-        },
-        {
-          "date": "2026-12-24",
-          "price": 3768
-        },
-        {
-          "date": "2026-12-25",
-          "price": 3775
-        },
-        {
-          "date": "2026-12-26",
-          "price": 3782
         }
       ]
     },
