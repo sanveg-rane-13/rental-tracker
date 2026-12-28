@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-28T01:07:34+00:00",
+  "updated_at": "2026-12-28T11:34:42+00:00",
   "units": {
     "333 Grand|1009": {
       "building": "333 Grand",
@@ -171,37 +171,6 @@
         {
           "date": "2026-12-13",
           "price": 3140
-        }
-      ]
-    },
-    "88 Regent|1504": {
-      "building": "88 Regent",
-      "unit": "1504",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3795,
-      "base_rent_max": null,
-      "available": "Now",
-      "sqft": 636,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-10-06",
-      "price_history": [
-        {
-          "date": "2026-10-06",
-          "price": 3950
-        },
-        {
-          "date": "2026-11-04",
-          "price": 3621
-        },
-        {
-          "date": "2026-11-10",
-          "price": 3479
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3795
         }
       ]
     },
