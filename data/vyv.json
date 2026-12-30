@@ -1,26 +1,7 @@
 {
   "property": "VYV",
-  "updated_at": "2026-12-20T12:20:52+00:00",
+  "updated_at": "2026-12-30T17:01:21+00:00",
   "units": {
-    "|N-0709": {
-      "building": "",
-      "unit": "N-0709",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 4178,
-      "base_rent_max": null,
-      "available": "3/20/2027",
-      "sqft": 836,
-      "special": null,
-      "floor_plan": "A22",
-      "first_seen": "2026-12-20",
-      "price_history": [
-        {
-          "date": "2026-12-20",
-          "price": 4178
-        }
-      ]
-    },
     "|N-1204": {
       "building": "",
       "unit": "N-1204",
@@ -37,25 +18,6 @@
         {
           "date": "2026-12-20",
           "price": 3853
-        }
-      ]
-    },
-    "|N-1704": {
-      "building": "",
-      "unit": "N-1704",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3873,
-      "base_rent_max": null,
-      "available": "1/18/2027",
-      "sqft": 739,
-      "special": null,
-      "floor_plan": "A13",
-      "first_seen": "2026-12-20",
-      "price_history": [
-        {
-          "date": "2026-12-20",
-          "price": 3873
         }
       ]
     },
@@ -301,7 +263,7 @@
       "unit": "S-3462",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 5041,
+      "base_rent": 5042,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 965,
@@ -344,6 +306,10 @@
         {
           "date": "2026-12-20",
           "price": 5041
+        },
+        {
+          "date": "2026-12-30",
+          "price": 5042
         }
       ]
     }
