@@ -1,26 +1,7 @@
 {
   "property": "IronState Properties",
-  "updated_at": "2026-12-30T17:01:21+00:00",
+  "updated_at": "2026-12-30T23:39:24+00:00",
   "units": {
-    "50 Columbus|4775278": {
-      "building": "50 Columbus",
-      "unit": "4775278",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3765,
-      "base_rent_max": null,
-      "available": "03/08/2027",
-      "sqft": 733,
-      "special": null,
-      "floor_plan": "4775278",
-      "first_seen": "2026-12-15",
-      "price_history": [
-        {
-          "date": "2026-12-15",
-          "price": 3765
-        }
-      ]
-    },
     "50 Columbus|4775281": {
       "building": "50 Columbus",
       "unit": "4775281",
@@ -158,25 +139,6 @@
         }
       ]
     },
-    "70 Columbus|2042227": {
-      "building": "70 Columbus",
-      "unit": "2042227",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3470,
-      "base_rent_max": null,
-      "available": "02/05/2027",
-      "sqft": 724,
-      "special": null,
-      "floor_plan": "2042227",
-      "first_seen": "2026-12-17",
-      "price_history": [
-        {
-          "date": "2026-12-17",
-          "price": 3470
-        }
-      ]
-    },
     "90 Columbus|2442541": {
       "building": "90 Columbus",
       "unit": "2442541",
@@ -276,6 +238,25 @@
         }
       ]
     },
+    "90 Columbus|2442632": {
+      "building": "90 Columbus",
+      "unit": "2442632",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3905,
+      "base_rent_max": null,
+      "available": "03/27/2027",
+      "sqft": 716,
+      "special": null,
+      "floor_plan": "2442632",
+      "first_seen": "2026-12-30",
+      "price_history": [
+        {
+          "date": "2026-12-30",
+          "price": 3905
+        }
+      ]
+    },
     "90 Columbus|2442655": {
       "building": "90 Columbus",
       "unit": "2442655",
@@ -311,6 +292,25 @@
         {
           "date": "2026-12-28",
           "price": 3620
+        }
+      ]
+    },
+    "The Gotham|5059874": {
+      "building": "The Gotham",
+      "unit": "5059874",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3730,
+      "base_rent_max": null,
+      "available": "03/14/2027",
+      "sqft": 754,
+      "special": null,
+      "floor_plan": "5059874",
+      "first_seen": "2026-12-30",
+      "price_history": [
+        {
+          "date": "2026-12-30",
+          "price": 3730
         }
       ]
     }
