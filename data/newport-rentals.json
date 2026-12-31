@@ -1,6 +1,6 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-30T23:39:24+00:00",
+  "updated_at": "2026-12-31T06:25:44+00:00",
   "units": {
     "Aquablu|624": {
       "building": "Aquablu",
@@ -7436,7 +7436,7 @@
       "rent": 4377,
       "base_rent": 4319,
       "base_rent_max": null,
-      "available": "12/31/2026",
+      "available": "Now",
       "sqft": 776,
       "special": null,
       "floor_plan": null,

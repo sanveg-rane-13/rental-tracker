@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-30T23:39:24+00:00",
+  "updated_at": "2026-12-31T06:25:44+00:00",
   "units": {
     "333 Grand|1009": {
       "building": "333 Grand",
@@ -313,7 +313,7 @@
       "unit": "213",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3400,
+      "base_rent": 3245,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 871,
@@ -324,6 +324,10 @@
         {
           "date": "2026-12-27",
           "price": 3400
+        },
+        {
+          "date": "2026-12-31",
+          "price": 3245
         }
       ]
     },
@@ -374,7 +378,7 @@
       "unit": "820",
       "beds": "1 Bedroom",
       "rent": null,
-      "base_rent": 3625,
+      "base_rent": 3395,
       "base_rent_max": null,
       "available": "Now",
       "sqft": 669,
@@ -385,6 +389,10 @@
         {
           "date": "2026-12-30",
           "price": 3625
+        },
+        {
+          "date": "2026-12-31",
+          "price": 3395
         }
       ]
     }

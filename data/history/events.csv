@@ -14709,3 +14709,20 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-30T23:39,2026-12-30 18:39,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-30T23:39,2026-12-30 18:39,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-30T23:39,2026-12-30 18:39,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-31T06:25,2026-12-31 01:25,Newport Rentals,Laguna,1707,1 Bedroom,available_change,4377,,4319,,4377,Now,12/31/2026,776,,,2026-12-02,
+2026-12-31T06:25,2026-12-31 01:25,BLVD Collection,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/blvd-401
+2026-12-31T06:25,2026-12-31 01:25,Liberty Harbor,The Zenith,213,1 Bedroom,price_change,3245,3400,3245,,,Now,,871,,,2026-12-27,
+2026-12-31T06:25,2026-12-31 01:25,Liberty Harbor,The Zenith,820,1 Bedroom,price_change,3395,3625,3395,,,Now,,669,,,2026-12-30,
+2026-12-31T06:25,2026-12-31 01:25,65 Bay Street,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/65-bay-street
+2026-12-31T06:25,2026-12-31 01:25,Avalon Cove,Avalon Cove,2219,1 Bedroom,available_change,3575,,3575,,,1/1/2027,12/31/2026,693,A2,10-month lease,2026-09-24,
+2026-12-31T06:25,2026-12-31 01:25,Avalon Cove,Avalon Cove,3151,1 Bedroom,available_change,3510,,3510,,,1/1/2027,12/31/2026,778,A5,10-month lease,2026-11-16,
+2026-12-31T06:25,2026-12-31 01:25,Avalon Cove,Avalon Cove,2128,1 Bedroom,available_change,3675,,3675,,,1/1/2027,12/31/2026,817,A8,10-month lease,2026-11-18,
+2026-12-31T06:25,2026-12-31 01:25,Avalon Cove,Avalon Cove,2121,1 Bedroom,available_change,3590,,3590,,,1/1/2027,12/31/2026,818,A10,10-month lease,2026-10-20,
+2026-12-31T06:25,2026-12-31 01:25,Avalon Cove,Avalon Cove,5239,1 Bedroom,available_change,3780,,3780,,,1/1/2027,12/31/2026,832,A11,10-month lease,2026-10-04,
+2026-12-31T06:25,2026-12-31 01:25,Avalon Cove,Avalon Cove,5539,1 Bedroom,available_change,4365,,4365,,,1/1/2027,12/31/2026,1351,A14LP,10-month lease,2026-10-02,
+2026-12-31T06:25,2026-12-31 01:25,Equity Apartments,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/hudson-point
+2026-12-31T06:25,2026-12-31 01:25,IronState Properties,50 Columbus,5255677,1 Bedroom,available_change,3560,,3560,,,02/27/2027,03/10/2027,678,5255677,,2026-12-29,
+2026-12-31T06:25,2026-12-31 01:25,IronState Properties,50 Columbus,4775281,1 Bedroom,available_change,3825,,3825,,,01/30/2027,02/10/2027,781,4775281,,2026-12-11,
+2026-12-31T06:25,2026-12-31 01:25,VYV,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/vyv--2
+2026-12-31T06:25,2026-12-31 01:25,Lenox,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/lenox
+2026-12-31T06:25,2026-12-31 01:25,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/235-grand--1
