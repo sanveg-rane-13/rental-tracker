@@ -1,6 +1,6 @@
 {
   "property": "Avalon Cove",
-  "updated_at": "2026-12-31T17:13:52+00:00",
+  "updated_at": "2026-12-31T23:38:00+00:00",
   "units": {
     "Avalon Cove|1109": {
       "building": "Avalon Cove",
@@ -671,6 +671,25 @@
         {
           "date": "2026-12-11",
           "price": 3575
+        }
+      ]
+    },
+    "Avalon Cove|2319": {
+      "building": "Avalon Cove",
+      "unit": "2319",
+      "beds": "1 Bedroom",
+      "rent": null,
+      "base_rent": 3655,
+      "base_rent_max": null,
+      "available": "2/3/2027",
+      "sqft": 693,
+      "special": "15-month lease",
+      "floor_plan": "A2",
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 3655
         }
       ]
     },

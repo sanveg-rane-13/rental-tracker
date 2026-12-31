@@ -1,7 +1,45 @@
 {
   "property": "Newport Rentals",
-  "updated_at": "2026-12-31T17:13:52+00:00",
+  "updated_at": "2026-12-31T23:38:00+00:00",
   "units": {
+    "Aquablu|2604": {
+      "building": "Aquablu",
+      "unit": "2604",
+      "beds": "1 Bedroom",
+      "rent": 4412,
+      "base_rent": 4369,
+      "base_rent_max": null,
+      "available": "3/5/2027",
+      "sqft": 790,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 4412
+        }
+      ]
+    },
+    "Aquablu|2904": {
+      "building": "Aquablu",
+      "unit": "2904",
+      "beds": "1 Bedroom",
+      "rent": 4427,
+      "base_rent": 4384,
+      "base_rent_max": null,
+      "available": "1/30/2027",
+      "sqft": 790,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 4427
+        }
+      ]
+    },
     "Aquablu|624": {
       "building": "Aquablu",
       "unit": "624",
@@ -402,6 +440,25 @@
         {
           "date": "2026-12-31",
           "price": 4043
+        }
+      ]
+    },
+    "Aquablu|725": {
+      "building": "Aquablu",
+      "unit": "725",
+      "beds": "1 Bedroom",
+      "rent": 4047,
+      "base_rent": 4004,
+      "base_rent_max": null,
+      "available": "2/21/2027",
+      "sqft": 795,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 4047
         }
       ]
     },
@@ -903,6 +960,44 @@
         {
           "date": "2026-12-31",
           "price": 4135
+        }
+      ]
+    },
+    "Atlantic|220": {
+      "building": "Atlantic",
+      "unit": "220",
+      "beds": "1 Bedroom",
+      "rent": 4059,
+      "base_rent": 4011,
+      "base_rent_max": null,
+      "available": "1/28/2027",
+      "sqft": 793,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 4059
+        }
+      ]
+    },
+    "Atlantic|2206": {
+      "building": "Atlantic",
+      "unit": "2206",
+      "beds": "1 Bedroom",
+      "rent": 4204,
+      "base_rent": 4156,
+      "base_rent_max": null,
+      "available": "1/30/2027",
+      "sqft": 795,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 4204
         }
       ]
     },
@@ -4905,58 +5000,22 @@
         }
       ]
     },
-    "East Hampton|1611": {
+    "East Hampton|1701": {
       "building": "East Hampton",
-      "unit": "1611",
+      "unit": "1701",
       "beds": "1 Bedroom",
-      "rent": 3715,
-      "base_rent": 3667,
+      "rent": 4204,
+      "base_rent": 4156,
       "base_rent_max": null,
-      "available": "Now",
-      "sqft": 743,
+      "available": "2/9/2027",
+      "sqft": 862,
       "special": null,
       "floor_plan": null,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-31",
       "price_history": [
         {
-          "date": "2026-12-22",
-          "price": 3578
-        },
-        {
-          "date": "2026-12-23",
-          "price": 3609
-        },
-        {
-          "date": "2026-12-24",
-          "price": 3638
-        },
-        {
-          "date": "2026-12-25",
-          "price": 3645
-        },
-        {
-          "date": "2026-12-26",
-          "price": 3652
-        },
-        {
-          "date": "2026-12-27",
-          "price": 3670
-        },
-        {
-          "date": "2026-12-28",
-          "price": 3683
-        },
-        {
-          "date": "2026-12-29",
-          "price": 3690
-        },
-        {
-          "date": "2026-12-30",
-          "price": 3701
-        },
-        {
           "date": "2026-12-31",
-          "price": 3715
+          "price": 4204
         }
       ]
     },
@@ -5028,6 +5087,25 @@
         {
           "date": "2026-12-31",
           "price": 4080
+        }
+      ]
+    },
+    "East Hampton|2804": {
+      "building": "East Hampton",
+      "unit": "2804",
+      "beds": "1 Bedroom",
+      "rent": 4224,
+      "base_rent": 4176,
+      "base_rent_max": null,
+      "available": "2/14/2027",
+      "sqft": 761,
+      "special": null,
+      "floor_plan": null,
+      "first_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 4224
         }
       ]
     },

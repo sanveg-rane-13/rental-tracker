@@ -14809,3 +14809,19 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2026-12-31T17:13,2026-12-31 12:13,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-31T17:13,2026-12-31 12:13,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2026-12-31T17:13,2026-12-31 12:13,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,Aquablu,725,1 Bedroom,listed,4047,,4004,,4047,2/21/2027,,795,,,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,Atlantic,220,1 Bedroom,listed,4059,,4011,,4059,1/28/2027,,793,,,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,Atlantic,2206,1 Bedroom,listed,4204,,4156,,4204,1/30/2027,,795,,,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,East Hampton,1701,1 Bedroom,listed,4204,,4156,,4204,2/9/2027,,862,,,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,East Hampton,2804,1 Bedroom,listed,4224,,4176,,4224,2/14/2027,,761,,,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,Aquablu,2604,1 Bedroom,listed,4412,,4369,,4412,3/5/2027,,790,,,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,Aquablu,2904,1 Bedroom,listed,4427,,4384,,4427,1/30/2027,,790,,,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Newport Rentals,East Hampton,1611,1 Bedroom,delisted,3715,,3667,,3715,Now,,743,,,2026-12-22,
+2026-12-31T23:38,2026-12-31 18:38,BLVD Collection,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-31T23:38,2026-12-31 18:38,65 Bay Street,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-31T23:38,2026-12-31 18:38,Avalon Cove,Avalon Cove,2319,1 Bedroom,listed,3655,,3655,,,2/3/2027,,693,A2,15-month lease,2026-12-31,
+2026-12-31T23:38,2026-12-31 18:38,Equity Apartments,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-31T23:38,2026-12-31 18:38,IronState Properties,50 Columbus,5255677,1 Bedroom,delisted,3560,,3560,,,02/27/2027,,678,5255677,,2026-12-29,
+2026-12-31T23:38,2026-12-31 18:38,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-31T23:38,2026-12-31 18:38,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2026-12-31T23:38,2026-12-31 18:38,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
