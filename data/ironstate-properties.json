@@ -1,6 +1,6 @@
 {
   "property": "IronState Properties",
-  "updated_at": "2026-12-31T23:38:01+00:00",
+  "updated_at": "2027-01-01T06:57:43+00:00",
   "units": {
     "50 Columbus|4775281": {
       "building": "50 Columbus",
@@ -117,25 +117,6 @@
         {
           "date": "2026-12-02",
           "price": 3940
-        }
-      ]
-    },
-    "90 Columbus|2442541": {
-      "building": "90 Columbus",
-      "unit": "2442541",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3505,
-      "base_rent_max": null,
-      "available": "03/11/2027",
-      "sqft": 583,
-      "special": null,
-      "floor_plan": "2442541",
-      "first_seen": "2026-12-11",
-      "price_history": [
-        {
-          "date": "2026-12-11",
-          "price": 3505
         }
       ]
     },

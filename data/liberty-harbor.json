@@ -1,6 +1,6 @@
 {
   "property": "Liberty Harbor",
-  "updated_at": "2026-12-31T23:38:00+00:00",
+  "updated_at": "2027-01-01T06:57:43+00:00",
   "units": {
     "333 Grand|1009": {
       "building": "333 Grand",
@@ -228,25 +228,6 @@
         {
           "date": "2026-11-10",
           "price": 3545
-        }
-      ]
-    },
-    "The Junction|104": {
-      "building": "The Junction",
-      "unit": "104",
-      "beds": "1 Bedroom",
-      "rent": null,
-      "base_rent": 3625,
-      "base_rent_max": null,
-      "available": "1/1/2027",
-      "sqft": 746,
-      "special": null,
-      "floor_plan": null,
-      "first_seen": "2026-11-20",
-      "price_history": [
-        {
-          "date": "2026-11-20",
-          "price": 3625
         }
       ]
     },
