@@ -14935,3 +14935,11 @@ time_utc,time_ny,property,building,unit,beds,event,price,old_price,base_rent,bas
 2027-01-01T17:27,2027-01-01 12:27,VYV,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2027-01-01T17:27,2027-01-01 12:27,Lenox,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
 2027-01-01T17:27,2027-01-01 12:27,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,panda_entity units not found - ApartmentList layout may have changed
+2027-01-01T23:40,2027-01-01 18:40,Newport Rentals,Atlantic,3008,1 Bedroom,delisted,3991,,3943,,3991,Now,,758,,1 Month Free,2026-10-20,
+2027-01-01T23:40,2027-01-01 18:40,Newport Rentals,Southampton,1404,1 Bedroom,delisted,3946,,3898,,3946,Now,,851,,,2026-12-23,
+2027-01-01T23:40,2027-01-01 18:40,BLVD Collection,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/blvd-401
+2027-01-01T23:40,2027-01-01 18:40,65 Bay Street,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/65-bay-street
+2027-01-01T23:40,2027-01-01 18:40,Equity Apartments,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/hudson-point
+2027-01-01T23:40,2027-01-01 18:40,VYV,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/vyv--2
+2027-01-01T23:40,2027-01-01 18:40,Lenox,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/lenox
+2027-01-01T23:40,2027-01-01 18:40,Northern Chapter Properties,,,,site_failed,,,,,,,,,,,,403 Client Error:  for url: https://www.apartmentlist.com/nj/jersey-city/235-grand--1
